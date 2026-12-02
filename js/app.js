@@ -13,6 +13,7 @@ import { toast } from './ui.js';
 import { renderSyncBadge, viewHome, viewLesson, viewSession, viewSettings } from './vues.js';
 import { appId, listeOn, setListeSort, startListeReview, viewListe } from './ma-liste.js';
 import { closeSheet, initBulle, openSheet, sheet, updateBubble } from './bulle.js';
+import { initMasque, onClickMasque } from './masque.js';
 
 const app = document.getElementById('app');
 
@@ -155,6 +156,8 @@ function onClick(e) {
     advance(ctx.session.idx);
     return;
   }
+  // Tableaux de mots : cacher un côté, dévoiler une ligne (avant les furigana : la case cachée a la priorité).
+  if (onClickMasque(e)) return;
   const ruby = e.target.closest('ruby');
   const reading = e.target.closest('.kana');
   if (document.body.classList.contains('nofuri')) {
@@ -312,6 +315,7 @@ async function main() {
     furiBtn.before(pin);
   }
   initBulle();
+  initMasque();
   // Le défilement est géré par l'appli (haut de page, retour à l'endroit touché sur l'accueil).
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   document.addEventListener('click', noterClic, true);

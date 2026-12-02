@@ -139,6 +139,12 @@ l'utilisateur peut ouvrir ce niveau sans finir le précédent (qui reste ouvert 
 
 ## Historique des changements du moteur
 
+### 2026-12-02 — Cacher un côté des tableaux de mots (s'interroger)
+- Dans une leçon, au-dessus de chaque tableau `words` / `vocab` : « Tout · Cacher le sens · Cacher le japonais » ; glisser le
+  doigt sur le tableau (gauche = sens caché, droite = japonais caché, l'autre sens = tout). Toucher une case cachée
+  dévoile la ligne (et son exemple). Choix valable pour la leçon ouverte, rien d'enregistré (`js/masque.js`).
+- Contenu : rien à faire ; le japonais à gauche (`jp`, `kana`) et le sens à droite (`fr`) des tableaux, comme aujourd'hui.
+
 ### 2026-11-15 — N4 commencé en avance : plus de rappels de leçons jamais faites
 - Quand un niveau a été ouvert en avance, les rappels des leçons, les tests et les examens ne prennent que des
   exercices dont **toutes les leçons de `uses` sont faites** (ou déjà vus). Parcours normal : rien ne change.

@@ -12,6 +12,7 @@ import { focusMastery, focusUnlocked } from './points-cles.js';
 import { finish } from './seance.js';
 import { bar, pct } from './ui.js';
 import { entryOf, kanaOf, listeOn, starBtn } from './ma-liste.js';
+import { barre, ligneVue, modeDe } from './masque.js';
 
 export function viewHome() {
   const statuses = stepStatuses();
@@ -108,19 +109,22 @@ function icon(s) {
 }
 
 // Tableau de mots (leçons de vocabulaire). La lecture suit le réglage des furigana.
+// Cases repérées pour pouvoir cacher un côté (c-jp : mot et lecture ; c-fr : sens) et les dévoiler ligne par ligne.
 function viewWords(words, src = '') {
-  const rows = words.map(w => {
-    let r = `<tr><td class="jp">${rich(w.jp)}</td><td class="jp kana"><span class="reading">${esc(w.kana || '')}</span></td><td>${rich(w.fr)}</td><td class="star-cell">${starBtn({ jp: w.jp, kana: w.kana || kanaOf(w.jp), fr: plain(w.fr), src })}</td></tr>`;
+  const rows = words.map((w, i) => {
+    const r0 = `w${i}`;
+    let r = `<tr class="masque-ligne${ligneVue(r0) ? ' reveal' : ''}" data-r="${r0}"><td class="jp c-jp">${rich(w.jp)}</td><td class="jp kana c-jp"><span class="reading">${esc(w.kana || '')}</span></td><td class="c-fr">${rich(w.fr)}</td><td class="star-cell">${starBtn({ jp: w.jp, kana: w.kana || kanaOf(w.jp), fr: plain(w.fr), src })}</td></tr>`;
     if (w.ex) r += `<tr class="wex"><td colspan="4"><span class="jp">${rich(w.ex)}</span>${w.exFr ? `<span class="fr">${rich(w.exFr)}</span>` : ''}</td></tr>`;
     return r;
   });
-  return `<table class="words"><thead><tr><th>Mot</th><th>Lecture</th><th>Sens</th><th></th></tr></thead><tbody>${rows.join('')}</tbody></table>`;
+  return `${barre(src)}<table class="words masquable"><thead><tr><th>Mot</th><th>Lecture</th><th>Sens</th><th></th></tr></thead><tbody>${rows.join('')}</tbody></table>`;
 }
 
 // Sections d'une leçon ou d'une antisèche : texte, exemples, vocabulaire, tableau (grid), pièges.
-export function viewSections(sections = [], pieges = [], src = '') {
+// masquable : dans une leçon, les tableaux de vocabulaire ont la barre « cacher un côté » (pas dans l'antisèche).
+export function viewSections(sections = [], pieges = [], src = '', masquable = false) {
   let h = '';
-  for (const sec of sections) {
+  for (const [si, sec] of sections.entries()) {
     h += `<section><h2>${rich(sec.h)}</h2>${(sec.p || []).map(p => `<p>${rich(p)}</p>`).join('')}`;
     if (sec.grid) {
       h += `<div class="grid-wrap"><table class="grid"><thead><tr>${sec.grid.head.map(c => `<th>${rich(c)}</th>`).join('')}</tr></thead>`;
@@ -128,7 +132,10 @@ export function viewSections(sections = [], pieges = [], src = '') {
       h += `<tbody>${sec.grid.rows.map(r => `<tr>${r.map((c, i) => i ? `<td class="jp" data-label="${esc(plain(sec.grid.head[i] || ''))}">${rich(c)}</td>` : `<th>${rich(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
     }
     if (sec.ex?.length) h += `<ul class="examples">${sec.ex.map(e => `<li><span class="jp">${rich(e.jp)}</span><span class="fr">${rich(e.fr)}</span></li>`).join('')}</ul>`;
-    if (sec.vocab?.length) h += `<table class="vocab">${sec.vocab.map(v => `<tr><td class="jp">${rich(v.jp)}</td><td>${rich(v.fr)}</td><td class="star-cell">${starBtn({ jp: v.jp, kana: kanaOf(v.jp), fr: plain(v.fr), src })}</td></tr>`).join('')}</table>`;
+    if (sec.vocab?.length) {
+      const ligne = (v, i) => `<tr class="masque-ligne${ligneVue(`v${si}-${i}`) ? ' reveal' : ''}" data-r="v${si}-${i}"><td class="jp c-jp">${rich(v.jp)}</td><td class="c-fr">${rich(v.fr)}</td><td class="star-cell">${starBtn({ jp: v.jp, kana: kanaOf(v.jp), fr: plain(v.fr), src })}</td></tr>`;
+      h += `${masquable ? barre(src) : ''}<table class="vocab${masquable ? ' masquable' : ''}">${sec.vocab.map(ligne).join('')}</table>`;
+    }
     h += '</section>';
   }
   if (pieges?.length) h += `<section class="pieges"><h2>Pièges</h2><ul>${pieges.map(p => `<li>${rich(p)}</li>`).join('')}</ul></section>`;
@@ -139,10 +146,11 @@ export function viewLesson(id) {
   const l = ctx.C.lessonById[id];
   if (!l || stepStatuses()[`lesson:${id}`] === 'locked') return go('#/');
   const done = S.get().lessons[id]?.done;
-  let h = `<a class="back" href="#/">← Accueil</a><article class="lesson"><div class="lesson-head"><p class="muted">Leçon ${l.num}</p>${etoileBtn(id)}</div><h1>${rich(l.title)}</h1>`;
+  const mode = modeDe(id);
+  let h = `<a class="back" href="#/">← Accueil</a><article class="lesson${mode !== 'tout' ? ` masque-${mode}` : ''}"><div class="lesson-head"><p class="muted">Leçon ${l.num}</p>${etoileBtn(id)}</div><h1>${rich(l.title)}</h1>`;
   if (l.formula?.length) h += `<div class="formula">${l.formula.map(f => `<div>${rich(f)}</div>`).join('')}</div>`;
   if (l.words?.length) h += viewWords(l.words, l.id);
-  h += viewSections(l.sections, l.pieges, l.id);
+  h += viewSections(l.sections, l.pieges, l.id, true);
   h += `</article><div class="actions"><button class="btn primary" data-act="lesson-ex" data-id="${id}">${done ? 'Refaire les exercices' : 'Passer aux exercices'}</button>`;
   // Leçon déjà faite : enchaîner sur la leçon suivante (si elle est ouverte), sans repasser par l'accueil.
   const suivante = done ? leconSuivante(l) : null;
