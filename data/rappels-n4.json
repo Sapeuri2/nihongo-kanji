@@ -1,0 +1,3384 @@
+{
+  "niveau": "N4",
+  "questions": [
+    {
+      "id": "k4-r001",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{来週|らいしゅう}、==試験==を{受|う}けることにしました。",
+      "choices": [
+        "しけん",
+        "しっけん",
+        "じけん",
+        "しけい"
+      ],
+      "a": 0,
+      "fr": "J'ai décidé de passer l'examen la semaine prochaine.",
+      "explain": "**{試験|しけん}** : examen (試 し « essayer » + 験 けん « vérifier »). しっけん n'existe pas (pas de petit っ ici). じけん = {事件|じけん} (incident) : 事 じ ≠ 試 し. しけい = {死刑|しけい} (peine de mort), un autre mot. **〜ことにする** : décider soi-même de faire quelque chose. **{受|う}ける** : passer (un examen).",
+      "notions": [
+        "試験 (lecture)",
+        "ことにする",
+        "{受|う}ける"
+      ]
+    },
+    {
+      "id": "k4-r002",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{毎朝|まいあさ}、==じてんしゃ==で{会社|かいしゃ}に{通|かよ}っています。",
+      "choices": [
+        "自転車",
+        "自運車",
+        "自転者",
+        "字転車"
+      ],
+      "a": 0,
+      "fr": "Tous les matins, je vais au bureau à vélo.",
+      "explain": "**{自転車|じてんしゃ}** : vélo (自 じ « soi-même » + 転 てん « tourner » + 車 しゃ « véhicule »). 自運車 : 運 うん veut dire « transporter », pas « tourner ». 自転者 : 者 しゃ se lit pareil mais veut dire « personne », pas « véhicule ». 字転車 : 字 じ (caractère) ressemble à 自 mais ne veut pas dire « soi-même ». **〜で** : moyen de transport. **{通|かよ}っています** : aller régulièrement (habitude).",
+      "notions": [
+        "自転車 (kanji)",
+        "で (moyen)",
+        "〜ている (habitude)"
+      ]
+    },
+    {
+      "id": "k4-r003",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{明日|あした}の{朝|あさ}、==銀行==へ{行|い}かなければなりません。",
+      "choices": [
+        "ぎんこう",
+        "ぎんぎょう",
+        "きんこう",
+        "ぎんごう"
+      ],
+      "a": 0,
+      "fr": "Demain matin, je dois aller à la banque.",
+      "explain": "**{銀行|ぎんこう}** : banque (銀 ぎん « argent (métal) » + 行 こう « établissement »). ぎんぎょう : 行 se lit ぎょう dans d'autres mots ({修行|しゅぎょう}), pas ici. きんこう : 金 きん (or) ressemble à 銀 ぎん mais ce n'est pas le bon kanji. ぎんごう : le こう ne prend pas de dakuten. Dans la même phrase, 行 se lit い dans {行|い}く. **〜なければなりません** : devoir faire.",
+      "notions": [
+        "銀行 (lecture)",
+        "なければなりません",
+        "{行|い}く / 行 (on・kun)"
+      ]
+    },
+    {
+      "id": "k4-r004",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{毎週|まいしゅう}{土曜日|どようび}は、==としょかん==で{勉強|べんきょう}することにしています。",
+      "choices": [
+        "図書館",
+        "図書官",
+        "国書館",
+        "図書管"
+      ],
+      "a": 0,
+      "fr": "Chaque samedi, je me suis fixé d'étudier à la bibliothèque.",
+      "explain": "**{図書館|としょかん}** : bibliothèque (図 と « plan, dessin » + 書 しょ « écrire, livre » + 館 かん « grand bâtiment »). 図書官 : 官 かん veut dire « fonctionnaire », pas « bâtiment ». 国書館 : 国 こく (pays) ressemble à 図 mais se lit autrement. 図書管 : 管 かん (tuyau) se lit pareil que 館 mais n'a pas le même sens. **〜ことにしている** : s'être fixé une règle, une habitude. **で** : lieu où l'on fait l'action.",
+      "notions": [
+        "図書館 (kanji)",
+        "ことにしている",
+        "で (lieu de l'action)"
+      ]
+    },
+    {
+      "id": "k4-r005",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{父|ちち}は{毎日|まいにち}{車|くるま}を==運転==して{会社|かいしゃ}へ{行|い}きます。",
+      "choices": [
+        "うんてん",
+        "うんでん",
+        "うんどう"
+      ],
+      "a": 0,
+      "fr": "Mon père conduit sa voiture tous les jours pour aller au bureau.",
+      "explain": "**{運転|うんてん}** : conduire (運 うん « transporter » + 転 てん « tourner »). うんでん : 転 ne prend pas de dakuten ici (でん s'écrit avec 電 ou 田). うんどう = {運動|うんどう} (sport, mouvement) : 動 どう est un autre kanji. **〜を運転する** : conduire (un véhicule). **Vて、〜** : enchaîner deux actions (il conduit, puis il va au bureau).",
+      "notions": [
+        "運転 (lecture)",
+        "を〜する (complément)",
+        "Vて (enchaînement)"
+      ]
+    },
+    {
+      "id": "k4-r006",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{昨日|きのう}は{友達|ともだち}と==えいが==を{見|み}に{行|い}きました。",
+      "choices": [
+        "映画",
+        "英画",
+        "映書",
+        "央画"
+      ],
+      "a": 0,
+      "fr": "Hier, je suis allé voir un film avec un ami.",
+      "explain": "**{映画|えいが}** : film (映 えい « refléter, projeter » + 画 が « image »). 英画 : 英 えい (anglais) se lit pareil mais n'a pas le sens de « projeter ». 映書 : 書 しょ (écrire) ne se lit pas が. 央画 : 央 おう (centre) est une partie du kanji 映, mais ce n'est pas le bon kanji. **{見|み}に行く** : aller faire quelque chose (Vます sans ます + に行く). **と** : avec quelqu'un.",
+      "notions": [
+        "映画 (kanji)",
+        "Vに行く (but)",
+        "と (avec)"
+      ]
+    },
+    {
+      "id": "k4-r007",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{先生|せんせい}に==質問==してもいいですか。",
+      "choices": [
+        "しつもん",
+        "しっもん",
+        "しちもん",
+        "じつもん"
+      ],
+      "a": 0,
+      "fr": "Puis-je poser une question au professeur ?",
+      "explain": "**{質問|しつもん}** : question (質 しつ « qualité, nature » + 問 もん « demander »). しっもん n'existe pas (pas de petit っ ici). しち est une vraie lecture de 質, mais dans {質屋|しちや} (prêteur sur gages), pas dans ce mot. じつもん : 実 じつ (réel) est un autre kanji. **〜てもいいですか** : demander la permission. **{先生|せんせい}に** : la personne à qui l'on pose la question.",
+      "notions": [
+        "質問 (lecture)",
+        "〜てもいいですか",
+        "に (destinataire)"
+      ]
+    },
+    {
+      "id": "k4-r008",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{頭|あたま}が{痛|いた}いので、==びょういん==へ{行|い}ったほうがいいですよ。",
+      "choices": [
+        "病院",
+        "病員",
+        "病完"
+      ],
+      "a": 0,
+      "fr": "Tu as mal à la tête, alors tu devrais aller à l'hôpital.",
+      "explain": "**{病院|びょういん}** : hôpital (病 びょう « maladie » + 院 いん « établissement »). 病員 : 員 いん (membre, comme dans {会社員|かいしゃいん}) se lit pareil mais ne désigne pas un lieu. 病完 : 完 かん (complet) se lit autrement et n'a pas de rapport. **〜ので** : raison (« comme j'ai mal… »). **〜たほうがいい** : conseil (« tu devrais »).",
+      "notions": [
+        "病院 (kanji)",
+        "ので (raison)",
+        "〜たほうがいい"
+      ]
+    },
+    {
+      "id": "k4-r009",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{私|わたし}の{趣味|しゅみ}は{古|ふる}い{切手|きって}を==集める==ことです。",
+      "choices": [
+        "あつめる",
+        "あつまる",
+        "ひろめる"
+      ],
+      "a": 0,
+      "fr": "Mon passe-temps est de collecter de vieux timbres.",
+      "explain": "**{集|あつ}める** : rassembler, collecter (verbe transitif : on collecte *quelque chose*, avec を). あつまる = {集|あつ}まる (se rassembler, verbe intransitif) : on ne peut pas dire 切手を集まる. ひろめる = {広|ひろ}める (répandre, faire connaître) : autre kanji, 広. **〜ことです** : « mon passe-temps est de… » ({趣味|しゅみ}は〜ことです).",
+      "notions": [
+        "集める (lecture)",
+        "を + verbe transitif",
+        "趣味は〜ことです"
+      ]
+    },
+    {
+      "id": "k4-r010",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{先生|せんせい}の==せつめい==は{短|みじか}くて、よくわかりました。",
+      "choices": [
+        "説明",
+        "説名",
+        "話明",
+        "読明"
+      ],
+      "a": 0,
+      "fr": "L'explication du professeur était courte et j'ai bien compris.",
+      "explain": "**{説明|せつめい}** : explication (説 せつ « expliquer » + 明 めい « clair »). 説名 : 名 めい (nom) se lit pareil mais ne veut pas dire « clair ». 話明 : 話 se lit はなす / わ, pas せつ. 読明 : 読 どく (lire) ressemble à 説 (même clé 言) mais ne se lit pas せつ. **{短|みじか}くて** : adjectif en い, forme en くて pour relier deux idées. **わかる** : comprendre.",
+      "notions": [
+        "説明 (kanji)",
+        "adjectif en い + くて",
+        "わかる"
+      ]
+    },
+    {
+      "id": "k4-r011",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "この==町==には{大|おお}きい{公園|こうえん}があります。",
+      "choices": [
+        "むら",
+        "ちょう",
+        "いち",
+        "まち"
+      ],
+      "a": 3,
+      "fr": "Dans cette ville, il y a un grand parc.",
+      "explain": "**{町|まち}** : ville, quartier. ちょう est la lecture on de 町 dans des noms ({町長|ちょうちょう}), mais le mot seul se lit まち. むら = {村|むら} (village), いち = {市|いち} (marché) : autres kanji. **〜には〜があります** : il y a … (lieu + には).",
+      "notions": [
+        "町 (lecture)",
+        "〜には〜があります",
+        "この + nom"
+      ]
+    },
+    {
+      "id": "k4-r012",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==むら==から{町|まち}まで、バスで{一時間|いちじかん}かかります。",
+      "choices": [
+        "町",
+        "材",
+        "村",
+        "林"
+      ],
+      "a": 2,
+      "fr": "Du village à la ville, il faut une heure en bus.",
+      "explain": "**{村|むら}** : village (村 むら, on : そん). 町 まち est la ville, citée juste après. 林 はやし (bosquet) a aussi la clé 木 mais autre lecture. 材 ざい (matériau) ressemble à 村. **〜から〜まで** : de … à … ; **かかる** : durer.",
+      "notions": [
+        "村 (kanji)",
+        "〜から〜まで",
+        "時間がかかる"
+      ]
+    },
+    {
+      "id": "k4-r013",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{来月|らいげつ}、==京都==へ{旅行|りょこう}に{行|い}くつもりです。",
+      "choices": [
+        "けいと",
+        "きょうど",
+        "きょうと",
+        "きょうとう"
+      ],
+      "a": 2,
+      "fr": "Le mois prochain, je compte aller en voyage à Kyoto.",
+      "explain": "**{京都|きょうと}** : Kyoto (京 きょう « capitale » + 都 と « capitale, métropole »). けいと = {毛糸|けいと} (fil de laine) ; きょうど : le と ne prend pas de dakuten ; きょうとう : 都 ne se lit pas とう ici. **〜つもりです** : avoir l'intention de. **〜に行く** : aller faire.",
+      "notions": [
+        "京都 (lecture)",
+        "つもりです",
+        "Nに行く (but)"
+      ]
+    },
+    {
+      "id": "k4-r014",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{日本|にほん}の==とうきょうと==は、{人|ひと}が{多|おお}いです。",
+      "choices": [
+        "東京郡",
+        "東京部",
+        "東亰都",
+        "東京都"
+      ],
+      "a": 3,
+      "fr": "Tokyo (la métropole) est très peuplé.",
+      "explain": "**{東京都|とうきょうと}** : la métropole de Tokyo (都 と). 部 ぶ (partie) se lit autrement ; 郡 ぐん (district) ressemble à 都 (même partie 阝) ; 亰 n'est pas un kanji courant. **A は B が多い** : A a beaucoup de B (thème + sujet).",
+      "notions": [
+        "東京都 (kanji)",
+        "は〜が多い",
+        "都 (と)"
+      ]
+    },
+    {
+      "id": "k4-r015",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{去年|きょねん}、==市民==プールができました。",
+      "choices": [
+        "しみん",
+        "いちみん",
+        "しめい",
+        "しみ"
+      ],
+      "a": 0,
+      "fr": "L'an dernier, la piscine municipale a été construite.",
+      "explain": "**{市民|しみん}** : citoyens, habitants d'une ville (市 し « ville » + 民 みん « peuple »). いち est la lecture de 市 dans {市場|いちば} (marché). しめい = {氏名|しめい} (nom et prénom). しみ = tache. **〜ができる** : être construit, se faire.",
+      "notions": [
+        "市民 (lecture)",
+        "〜ができる",
+        "去年"
+      ]
+    },
+    {
+      "id": "k4-r016",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==けん==の{名前|なまえ}を{書|か}いてください。",
+      "choices": [
+        "券",
+        "見",
+        "件",
+        "県"
+      ],
+      "a": 3,
+      "fr": "Écrivez le nom de la préfecture.",
+      "explain": "**{県|けん}** : préfecture. 件 けん (cas, affaire) et 券 けん (ticket) se lisent pareil mais n'ont pas ce sens. 見 (けん dans {見学|けんがく}) est un autre mot. **〜てください** : demande polie.",
+      "notions": [
+        "県 (kanji)",
+        "〜てください",
+        "名前を書く"
+      ]
+    },
+    {
+      "id": "k4-r017",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{駅|えき}の{前|まえ}の==本屋==で{雑誌|ざっし}を{買|か}いました。",
+      "choices": [
+        "もとや",
+        "ほんだな",
+        "ほんや",
+        "ほんおく"
+      ],
+      "a": 2,
+      "fr": "J'ai acheté un magazine à la librairie devant la gare.",
+      "explain": "**{本屋|ほんや}** : librairie (本 ほん + 屋 や « boutique »). 屋 se lit おく dans {屋上|おくじょう} (toit-terrasse). もとや : 本 もと (kun) ne s'emploie pas ici. ほんだな = {本棚|ほんだな} (étagère). **で** : lieu de l'action.",
+      "notions": [
+        "本屋 (lecture)",
+        "で (lieu)",
+        "を買う"
+      ]
+    },
+    {
+      "id": "k4-r018",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{学校|がっこう}の==しょくどう==で、{昼|ひる}ご{飯|はん}を{食|た}べます。",
+      "choices": [
+        "会堂",
+        "食常",
+        "食当",
+        "食堂"
+      ],
+      "a": 3,
+      "fr": "Je mange mon déjeuner à la cantine de l'école.",
+      "explain": "**{食堂|しょくどう}** : cantine, restaurant (食 しょく « manger » + 堂 どう « grande salle »). 当 とう et 常 じょう ressemblent à 堂 (le haut du kanji). 会堂 かいどう = salle de réunion : 会 ne dit pas « manger ». **で** : lieu de l'action.",
+      "notions": [
+        "食堂 (kanji)",
+        "で (lieu)",
+        "昼ご飯"
+      ]
+    },
+    {
+      "id": "k4-r019",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==教室==に、{学生|がくせい}が{三十人|さんじゅうにん}います。",
+      "choices": [
+        "きょうしち",
+        "きょうじつ",
+        "きょうしつ",
+        "こうしつ"
+      ],
+      "a": 2,
+      "fr": "Il y a trente étudiants dans la salle de classe.",
+      "explain": "**{教室|きょうしつ}** : salle de classe (教 きょう « enseigner » + 室 しつ « pièce »). しち est une lecture de 質 ({質屋|しちや}), pas de 室. じつ : 実 じつ est un autre kanji. こうしつ = {皇室|こうしつ} (famille impériale). **に〜がいる** : il y a (êtres vivants). **三十人** : さんじゅうにん.",
+      "notions": [
+        "教室 (lecture)",
+        "に〜がいる",
+        "〜人 (compteur)"
+      ]
+    },
+    {
+      "id": "k4-r020",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "パーティーをするために、{広|ひろ}い==ばしょ==を{探|さが}しています。",
+      "choices": [
+        "場所",
+        "揚所",
+        "湯所",
+        "場断"
+      ],
+      "a": 0,
+      "fr": "Je cherche un endroit spacieux pour faire la fête.",
+      "explain": "**{場所|ばしょ}** : endroit (場 ば « lieu » + 所 しょ « endroit »). 揚 よう (lever) et 湯 ゆ (eau chaude) ressemblent à 場. 断 だん (couper) n'a aucun rapport avec 所. **〜ために** : dans le but de. **〜ている** : action en cours.",
+      "notions": [
+        "場所 (kanji)",
+        "〜ために",
+        "〜ている"
+      ]
+    },
+    {
+      "id": "k4-r021",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "ここで==写真==を{撮|と}ってもいいですか。",
+      "choices": [
+        "しゃしん",
+        "しゃじん",
+        "しゃっしん",
+        "じゃしん"
+      ],
+      "a": 0,
+      "fr": "Puis-je prendre une photo ici ?",
+      "explain": "**{写真|しゃしん}** : photo (写 しゃ « copier » + 真 しん « vrai »). しゃじん / じゃしん : pas de dakuten ; しゃっしん : pas de petit っ. **〜てもいいですか** : demander la permission. **{撮|と}る** : prendre (une photo).",
+      "notions": [
+        "写真 (lecture)",
+        "〜てもいいですか",
+        "写真を撮る"
+      ]
+    },
+    {
+      "id": "k4-r022",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{地下鉄|ちかてつ}の==ちず==を{見|み}せてください。",
+      "choices": [
+        "地区",
+        "池図",
+        "地図",
+        "他図"
+      ],
+      "a": 2,
+      "fr": "Montrez-moi le plan du métro, s'il vous plaît.",
+      "explain": "**{地図|ちず}** : carte, plan (地 ち « terre » + 図 ず « plan »). 池 いけ (étang) ressemble à 地. 地区 ちく (quartier) est un vrai mot mais se lit ちく. 他 た (autre). **{見|み}せる** : montrer ; **〜てください**.",
+      "notions": [
+        "地図 (kanji)",
+        "〜てください",
+        "見せる"
+      ]
+    },
+    {
+      "id": "k4-r023",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==世界==で{一番|いちばん}{高|たか}い{山|やま}は{何|なん}ですか。",
+      "choices": [
+        "せけん",
+        "せかい",
+        "よかい",
+        "せがい"
+      ],
+      "a": 1,
+      "fr": "Quelle est la plus haute montagne du monde ?",
+      "explain": "**{世界|せかい}** : monde (世 せ + 界 かい « frontière »). せけん = {世間|せけん} (société). よ est l'autre lecture de 世 ({世|よ}の{中|なか}) mais pas ici. せがい : pas de dakuten. **{一番|いちばん}** + adjectif : le plus (superlatif).",
+      "notions": [
+        "世界 (lecture)",
+        "一番 + adjectif",
+        "何ですか"
+      ]
+    },
+    {
+      "id": "k4-r024",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{母|はは}は==だいどころ==で、{料理|りょうり}を{作|つく}っています。",
+      "choices": [
+        "台場",
+        "合所",
+        "台所",
+        "古所"
+      ],
+      "a": 2,
+      "fr": "Ma mère prépare le repas dans la cuisine.",
+      "explain": "**{台所|だいどころ}** : cuisine (台 だい + 所 ところ, lecture kun). 合 ご et 古 こ ressemblent à 台 (en partie). 台場 だいば = Odaiba (quartier de Tokyo) : 場 ば, pas 所 ところ. **〜ている** : action en cours.",
+      "notions": [
+        "台所 (kanji)",
+        "〜ている (en cours)",
+        "を作る"
+      ]
+    },
+    {
+      "id": "k4-r025",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{学校|がっこう}の==門==の{前|まえ}で{待|ま}っています。",
+      "choices": [
+        "もん",
+        "かど",
+        "とびら",
+        "ぼん"
+      ],
+      "a": 0,
+      "fr": "Je t'attends devant la porte de l'école.",
+      "explain": "**{門|もん}** : portail, porte d'entrée. かど (coin) s'écrit 角 ; il existe une lecture かど de 門 dans {門出|かどで} (départ), mais pas ici. とびら (battant) s'écrit 扉. **〜の前で** : devant. **〜ている** : action en cours.",
+      "notions": [
+        "門 (lecture)",
+        "〜の前で",
+        "〜ている"
+      ]
+    },
+    {
+      "id": "k4-r026",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==いけ==に、{魚|さかな}がいます。",
+      "choices": [
+        "他",
+        "地",
+        "池",
+        "湖"
+      ],
+      "a": 2,
+      "fr": "Il y a des poissons dans l'étang.",
+      "explain": "**{池|いけ}** : étang (氵 « eau » + 也). 湖 みずうみ (lac) est plus grand. 地 ち (terre) et 他 た (autre) ressemblent à 池. **に〜がいる** : il y a (être vivant).",
+      "notions": [
+        "池 (kanji)",
+        "に〜がいる",
+        "魚"
+      ]
+    },
+    {
+      "id": "k4-r027",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==野菜==を{毎日|まいにち}{食|た}べるようにしています。",
+      "choices": [
+        "のうさい",
+        "やさい",
+        "やしゃい",
+        "のさい"
+      ],
+      "a": 1,
+      "fr": "Je m'efforce de manger des légumes tous les jours.",
+      "explain": "**{野菜|やさい}** : légumes (野 や « champ » + 菜 さい « plante potagère »). の est le kun de 野 seul ({野原|のはら}) ; やしゃい : 菜 se lit さい ; のうさい : faux son long. **〜ようにしている** : faire un effort régulier pour.",
+      "notions": [
+        "野菜 (lecture)",
+        "ようにする",
+        "毎日"
+      ]
+    },
+    {
+      "id": "k4-r028",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==もり==の{中|なか}は、{暗|くら}いです。",
+      "choices": [
+        "林",
+        "木",
+        "森",
+        "村"
+      ],
+      "a": 2,
+      "fr": "La forêt est sombre à l'intérieur.",
+      "explain": "**{森|もり}** : forêt (trois 木). 林 はやし (bois) n'en a que deux, et est plus clairsemé. 木 き (arbre), 村 むら (village). **〜の中** : à l'intérieur. **{暗|くら}い** : adjectif en い.",
+      "notions": [
+        "森 (kanji)",
+        "〜の中",
+        "暗い"
+      ]
+    },
+    {
+      "id": "k4-r029",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{駅|えき}から{会社|かいしゃ}まで、==歩いて=={行|い}きます。",
+      "choices": [
+        "あるいて",
+        "あるきて",
+        "あるって",
+        "あゆいて"
+      ],
+      "a": 0,
+      "fr": "Je vais de la gare à l'entreprise à pied.",
+      "explain": "**{歩|ある}く** : marcher. Verbe en く : く → いて (あるいて). あるきて : forme erronée. あゆ- est une autre lecture (歩む あゆむ, littéraire). **〜から〜まで** : de … à …. **Vて** : moyen (à pied).",
+      "notions": [
+        "歩く (lecture)",
+        "Vて (く→いて)",
+        "〜から〜まで"
+      ]
+    },
+    {
+      "id": "k4-r030",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{毎朝|まいあさ}、{公園|こうえん}で==はしって==います。",
+      "choices": [
+        "足って",
+        "歩って",
+        "起って",
+        "走って"
+      ],
+      "a": 3,
+      "fr": "Tous les matins, je cours dans le parc.",
+      "explain": "**{走|はし}る** : courir. 起 き (起きる) contient la clé 走 mais veut dire « se lever ». 足 あし (jambe) ressemble à 走. 歩 ある (marcher). **〜ている** : habitude. **で** : lieu de l'action.",
+      "notions": [
+        "走る (kanji)",
+        "〜ている (habitude)",
+        "で (lieu)"
+      ]
+    },
+    {
+      "id": "k4-r031",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "ここで==止まって==ください。",
+      "choices": [
+        "とめて",
+        "しまって",
+        "とまって",
+        "やまって"
+      ],
+      "a": 2,
+      "fr": "Arrêtez-vous ici, s'il vous plaît.",
+      "explain": "**{止|と}まる** : s'arrêter (intransitif). La forme écrite 止まって donne とまって. とめて s'écrirait 止めて (transitif : arrêter quelque chose). しまって = {閉|し}まって (se fermer). **〜てください**.",
+      "notions": [
+        "止まる (lecture)",
+        "自動詞 止まる / 他動詞 止める",
+        "〜てください"
+      ]
+    },
+    {
+      "id": "k4-r032",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{勉強|べんきょう}が、なかなか==すすんで==いません。",
+      "choices": [
+        "進んで",
+        "追んで",
+        "通んで",
+        "道んで"
+      ],
+      "a": 0,
+      "fr": "Mes études n'avancent pas vraiment.",
+      "explain": "**{進|すす}む** : avancer (進 しん). 追 おう (poursuivre), 通 つう/とお(る) et 道 どう/みち ont tous la clé 辶. **なかなか〜ない** : ne pas arriver à. **〜ていません** : état non réalisé.",
+      "notions": [
+        "進む (kanji)",
+        "なかなか〜ない",
+        "〜ていません"
+      ]
+    },
+    {
+      "id": "k4-r033",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{毎日|まいにち}、{電車|でんしゃ}に==乗って=={学校|がっこう}へ{行|い}きます。",
+      "choices": [
+        "のって",
+        "のぼって",
+        "のりて",
+        "じょうって"
+      ],
+      "a": 0,
+      "fr": "Tous les jours, je prends le train pour aller à l'école.",
+      "explain": "**{乗|の}る** : monter (dans un véhicule), prendre. のぼる = {登|のぼ}る (gravir). じょう est la lecture on ({乗車|じょうしゃ}). **〜に乗る** : prendre (un transport) — particule に. **Vて** : enchaînement.",
+      "notions": [
+        "乗る (lecture)",
+        "〜に乗る",
+        "Vて (enchaînement)"
+      ]
+    },
+    {
+      "id": "k4-r034",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{駅|えき}へ{行|い}くとき、いつもこの{道|みち}を==とおって==います。",
+      "choices": [
+        "道って",
+        "通って",
+        "追って",
+        "過って"
+      ],
+      "a": 1,
+      "fr": "Quand je vais à la gare, je passe toujours par cette rue.",
+      "explain": "**{通|とお}る** : passer par. 道 みち est le nom (la rue). 過 か/す(ぎる) (dépasser). 追 おう (poursuivre). **を通る** : passer par un lieu (を = trajet). **〜とき** : quand.",
+      "notions": [
+        "通る (kanji)",
+        "を (trajet)",
+        "〜とき"
+      ]
+    },
+    {
+      "id": "k4-r035",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{友達|ともだち}に{荷物|にもつ}を==送りました==。",
+      "choices": [
+        "おくりまった",
+        "そうりました",
+        "おくりました",
+        "おくれました"
+      ],
+      "a": 2,
+      "fr": "J'ai envoyé un colis à un ami.",
+      "explain": "**{送|おく}る** : envoyer. おくれました = {遅|おく}れました (être en retard) ou {送|おく}れました (potentiel). そう est la lecture on ({送金|そうきん}). **に** : destinataire ; **を** : objet envoyé.",
+      "notions": [
+        "送る (lecture)",
+        "に (destinataire)",
+        "荷物"
+      ]
+    },
+    {
+      "id": "k4-r036",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{私|わたし}の{家|いえ}は、{駅|えき}から==とおい==です。",
+      "choices": [
+        "遠い",
+        "速い",
+        "違い",
+        "近い"
+      ],
+      "a": 0,
+      "fr": "Ma maison est loin de la gare.",
+      "explain": "**{遠|とお}い** : loin (遠 えん). 近 ちか(い) = proche, le contraire. 違 ちが(い) (différence) a la clé 辶 comme 遠. 速 はや(い) (rapide). **〜から** : à partir de / loin de. adjectif en い.",
+      "notions": [
+        "遠い (kanji)",
+        "adjectif en い",
+        "〜から (distance)"
+      ]
+    },
+    {
+      "id": "k4-r037",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==去年==の{夏|なつ}は、{暑|あつ}かったです。",
+      "choices": [
+        "きょうねん",
+        "さくねん",
+        "こぞ",
+        "きょねん"
+      ],
+      "a": 3,
+      "fr": "L'été dernier, il faisait chaud.",
+      "explain": "**{去年|きょねん}** : l'année dernière (去 きょ + 年 ねん). さくねん = {昨年|さくねん} (même sens, autre kanji). きょうねん n'existe pas. こぞ = {去年|こぞ} (vieux mot). **{暑|あつ}かった** : passé d'un adjectif en い.",
+      "notions": [
+        "去年 (lecture)",
+        "暑かった (passé adj-i)",
+        "〜の夏"
+      ]
+    },
+    {
+      "id": "k4-r038",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{少|すこ}し==まって==ください。",
+      "choices": [
+        "待って",
+        "持って",
+        "侍って",
+        "特って"
+      ],
+      "a": 0,
+      "fr": "Attendez un peu, s'il vous plaît.",
+      "explain": "**{待|ま}つ** : attendre (待 たい). 持 も(つ) (tenir, porter), 侍 さむらい (samouraï) et 特 とく (spécial) ressemblent à 待. **〜てください**. **{少|すこ}し** : un peu.",
+      "notions": [
+        "待つ (kanji)",
+        "〜てください",
+        "少し"
+      ]
+    },
+    {
+      "id": "k4-r039",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==急いで=={行|い}きましょう。",
+      "choices": [
+        "いそがで",
+        "きゅういで",
+        "あわいで",
+        "いそいで"
+      ],
+      "a": 3,
+      "fr": "Dépêchons-nous d'y aller.",
+      "explain": "**{急|いそ}ぐ** : se dépêcher. Verbe en ぐ : ぐ → いで (いそいで). きゅう est la lecture on ({急|きゅう}に = soudain). あわ(てる) = se précipiter, autre verbe. **Vましょう** : proposer de faire ensemble.",
+      "notions": [
+        "急ぐ (lecture)",
+        "Vて (ぐ→いで)",
+        "〜ましょう"
+      ]
+    },
+    {
+      "id": "k4-r040",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{明日|あした}は、==はやく=={起|お}きなければなりません。",
+      "choices": [
+        "旱く",
+        "草く",
+        "早く",
+        "速く"
+      ],
+      "a": 2,
+      "fr": "Demain, je dois me lever tôt.",
+      "explain": "**{早|はや}く** : tôt (moment). 速く (vite) concerne la vitesse. 草 くさ (herbe) et 旱 かん (sécheresse) ressemblent à 早. **〜なければなりません** : devoir. **{起|お}きる** : se lever.",
+      "notions": [
+        "早い (kanji)",
+        "なければなりません",
+        "起きる"
+      ]
+    },
+    {
+      "id": "k4-r041",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{彼|かれ}は==発音==が{上手|じょうず}ですね。",
+      "choices": [
+        "はつおん",
+        "はつね",
+        "ほつおん",
+        "はっおん"
+      ],
+      "a": 0,
+      "fr": "Il a une bonne prononciation, n'est-ce pas ?",
+      "explain": "**{発音|はつおん}** : prononciation (発 はつ + 音 おん). はっおん : pas de petit っ ; ほつ : 発 ne se lit pas ほつ ; ね est le kun de 音 ({音|ね}). **〜が上手です** : être bon en. **〜ね** : confirmation.",
+      "notions": [
+        "発音 (lecture)",
+        "〜が上手です",
+        "〜ね"
+      ]
+    },
+    {
+      "id": "k4-r042",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{駅|えき}に==ついて==から、{電話|でんわ}します。",
+      "choices": [
+        "突いて",
+        "付いて",
+        "看いて",
+        "着いて"
+      ],
+      "a": 3,
+      "fr": "Je téléphonerai après être arrivé à la gare.",
+      "explain": "**{着|つ}く** : arriver. 付く つく (se fixer, être attaché) se lit pareil mais ne veut pas dire « arriver ». 突く つく (piquer), 看 かん. **〜てから** : après avoir. **に** : destination.",
+      "notions": [
+        "着く (kanji)",
+        "〜てから",
+        "に (destination)"
+      ]
+    },
+    {
+      "id": "k4-r043",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{窓|まど}を==開けて==もいいですか。",
+      "choices": [
+        "かいけて",
+        "あいて",
+        "ひらけて",
+        "あけて"
+      ],
+      "a": 3,
+      "fr": "Puis-je ouvrir la fenêtre ?",
+      "explain": "**{開|あ}ける** : ouvrir (transitif, avec を). あいて = {開|あ}いて (s'ouvrir, intransitif) ; il faudrait écrire 開いて. ひらけて : 開ける ne se lit pas ひらける. **〜てもいいですか** : demander la permission.",
+      "notions": [
+        "開ける (lecture)",
+        "〜てもいいですか",
+        "他動詞 開ける / 自動詞 開く"
+      ]
+    },
+    {
+      "id": "k4-r044",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{辞書|じしょ}を==ひいて==、{調|しら}べました。",
+      "choices": [
+        "弓いて",
+        "号いて",
+        "引いて",
+        "弘いて"
+      ],
+      "a": 2,
+      "fr": "J'ai cherché dans le dictionnaire.",
+      "explain": "**{引|ひ}く** : tirer ; **{辞書|じしょ}を引く** : consulter un dictionnaire. 弓 ゆみ (arc) ressemble à 引. 弘 こう, 号 ごう : autres kanji. **Vて、V** : enchaînement. **{調|しら}べる** : chercher, vérifier.",
+      "notions": [
+        "引く (kanji)",
+        "辞書を引く",
+        "Vて、V"
+      ]
+    },
+    {
+      "id": "k4-r045",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{雨|あめ}ですから、{傘|かさ}を==持って=={行|い}きます。",
+      "choices": [
+        "もって",
+        "まって",
+        "じって",
+        "もちって"
+      ],
+      "a": 0,
+      "fr": "Comme il pleut, j'emporte un parapluie.",
+      "explain": "**{持|も}つ** : tenir, avoir sur soi. まって = {待|ま}って (attendre) : 待 ressemble à 持. もちって : forme fausse. **〜ていく** : emporter, faire en allant. **〜ですから** : parce que.",
+      "notions": [
+        "持つ (lecture)",
+        "〜ていく",
+        "〜ですから"
+      ]
+    },
+    {
+      "id": "k4-r046",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{友達|ともだち}に、{本|ほん}を==かして==あげました。",
+      "choices": [
+        "賃して",
+        "貸して",
+        "借して",
+        "貨して"
+      ],
+      "a": 1,
+      "fr": "J'ai prêté un livre à un ami.",
+      "explain": "**{貸|か}す** : prêter. 借 か(りる) = emprunter (le contraire). 貨 か (marchandise) ressemble à 貸 ; 賃 ちん (loyer). **〜てあげる** : faire pour quelqu'un. **に** : destinataire.",
+      "notions": [
+        "貸す (kanji)",
+        "〜てあげる",
+        "に (destinataire)"
+      ]
+    },
+    {
+      "id": "k4-r047",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{友達|ともだち}に{お金|かね}を==借りました==。",
+      "choices": [
+        "かしました",
+        "かえりました",
+        "かりました",
+        "しゃくりました"
+      ],
+      "a": 2,
+      "fr": "J'ai emprunté de l'argent à un ami.",
+      "explain": "**{借|か}りる** : emprunter. かしました = {貸|か}しました (prêter, le contraire). しゃく est la lecture on ({借金|しゃっきん}). かえりました = {帰|かえ}りました (rentrer). **に** : la personne à qui on emprunte.",
+      "notions": [
+        "借りる (lecture)",
+        "借りる / 貸す",
+        "に (source)"
+      ]
+    },
+    {
+      "id": "k4-r048",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{授業|じゅぎょう}では、{日本語|にほんご}を==つかって==ください。",
+      "choices": [
+        "吏って",
+        "仕って",
+        "使って",
+        "便って"
+      ],
+      "a": 2,
+      "fr": "En cours, utilisez le japonais, s'il vous plaît.",
+      "explain": "**{使|つか}う** : utiliser (使 し). 便 べん/びん (pratique) ressemble à 使. 吏 り, 仕 し/つか(える) (servir) : 仕 se lit aussi つか(える) mais veut dire « servir ». **で** : cadre. **〜てください**.",
+      "notions": [
+        "使う (kanji)",
+        "〜てください",
+        "で (cadre)"
+      ]
+    },
+    {
+      "id": "k4-r049",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{毎週|まいしゅう}、{日本語|にほんご}で==作文==を{書|か}きます。",
+      "choices": [
+        "つくぶん",
+        "さくぶん",
+        "さっぶん",
+        "さくもん"
+      ],
+      "a": 1,
+      "fr": "Chaque semaine, j'écris une rédaction en japonais.",
+      "explain": "**{作文|さくぶん}** : rédaction (作 さく + 文 ぶん). 文 se lit もん dans {文字|もんじ} mais ici ぶん. つくぶん : 作 つく(る) est le kun. さっぶん : pas de petit っ. **で** : langue utilisée.",
+      "notions": [
+        "作文 (lecture)",
+        "で (langue)",
+        "を書く"
+      ]
+    },
+    {
+      "id": "k4-r050",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{食|た}べる{前|まえ}に、{手|て}を==あらって==ください。",
+      "choices": [
+        "先って",
+        "流って",
+        "洗って",
+        "浅って"
+      ],
+      "a": 2,
+      "fr": "Lavez-vous les mains avant de manger.",
+      "explain": "**{洗|あら}う** : laver (洗 せん). 先 せん/さき se lit せん comme 洗 (partie de 洗). 流 りゅう/なが(れる) (couler) ; 浅 あさ(い) (peu profond). **〜前に** : avant de.",
+      "notions": [
+        "洗う (kanji)",
+        "〜前に",
+        "〜てください"
+      ]
+    },
+    {
+      "id": "k4-r051",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{手紙|てがみ}に==切手==を{貼|は}ります。",
+      "choices": [
+        "きりて",
+        "きって",
+        "きるて",
+        "せっしゅ"
+      ],
+      "a": 1,
+      "fr": "Je colle un timbre sur la lettre.",
+      "explain": "**{切手|きって}** : timbre (切 き + 手 て, petit っ). せっしゅ = {摂取|せっしゅ} (absorption), lectures on 切 せつ + 手 しゅ. きりて / きるて : formes fausses. **に貼る** : coller sur.",
+      "notions": [
+        "切手 (lecture)",
+        "に貼る",
+        "手紙"
+      ]
+    },
+    {
+      "id": "k4-r052",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "この{店|みせ}では、{古|ふる}い{本|ほん}を==うって==います。",
+      "choices": [
+        "買って",
+        "続って",
+        "売って",
+        "読って"
+      ],
+      "a": 2,
+      "fr": "Dans ce magasin, on vend de vieux livres.",
+      "explain": "**{売|う}る** : vendre. 買 か(う) = acheter (le contraire). 読 よ(む) et 続 つづ(く) contiennent 売 comme élément. **〜では** : dans (un lieu, en thème). **〜ている** : état habituel.",
+      "notions": [
+        "売る (kanji)",
+        "〜ている (état)",
+        "この店では"
+      ]
+    },
+    {
+      "id": "k4-r053",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==用事==があるので、{先|さき}に{帰|かえ}ります。",
+      "choices": [
+        "ゆうじ",
+        "ようごと",
+        "ようじ",
+        "よじ"
+      ],
+      "a": 2,
+      "fr": "J'ai quelque chose à faire, alors je rentre avant les autres.",
+      "explain": "**{用事|ようじ}** : affaire à régler (用 よう « utiliser » + 事 じ « chose »). ゆうじ : 用 ne se lit pas ゆう. ようごと : 事 se lit こと/ごと en kun, mais pas ici. よじ = {四時|よじ} (4 h). **〜ので** : raison. **{先|さき}に** : en premier.",
+      "notions": [
+        "用事 (lecture)",
+        "〜ので",
+        "先に"
+      ]
+    },
+    {
+      "id": "k4-r054",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{先生|せんせい}が、{日本語|にほんご}を==おしえて==くれました。",
+      "choices": [
+        "数えて",
+        "救えて",
+        "習えて",
+        "教えて"
+      ],
+      "a": 3,
+      "fr": "Le professeur m'a enseigné le japonais.",
+      "explain": "**{教|おし}える** : enseigner. 習 なら(う) = apprendre. 数 かぞ(える) (compter), 救 すく(う) (sauver) ressemblent à 教. **〜てくれる** : quelqu'un fait pour moi.",
+      "notions": [
+        "教える (kanji)",
+        "〜てくれる",
+        "日本語を"
+      ]
+    },
+    {
+      "id": "k4-r055",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{毎週|まいしゅう}、ピアノを==習って==います。",
+      "choices": [
+        "ならって",
+        "しゅうって",
+        "おそわって",
+        "まなんで"
+      ],
+      "a": 0,
+      "fr": "Je prends des cours de piano toutes les semaines.",
+      "explain": "**{習|なら}う** : apprendre (suivre un cours). しゅう est la lecture on ({習慣|しゅうかん}). おそわって = {教|おそ}わって, まなんで = {学|まな}んで : autres verbes, autres kanji. **〜ている** : habitude.",
+      "notions": [
+        "習う (lecture)",
+        "〜ている (habitude)",
+        "習う / 教える"
+      ]
+    },
+    {
+      "id": "k4-r056",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{来年|らいねん}の{試験|しけん}のために、{毎日|まいにち}==べんきょう==しています。",
+      "choices": [
+        "勉強",
+        "勉弱",
+        "免強",
+        "勉教"
+      ],
+      "a": 0,
+      "fr": "Pour l'examen de l'an prochain, j'étudie tous les jours.",
+      "explain": "**{勉強|べんきょう}** : étude (勉 べん « s'efforcer » + 強 きょう « fort »). 勉教 : 教 きょう se lit pareil mais veut dire « enseigner ». 免 めん (exempt) ressemble à 勉. 弱 じゃく (faible) est le contraire de 強. **〜ために**.",
+      "notions": [
+        "勉強 (kanji)",
+        "〜ために",
+        "〜ている"
+      ]
+    },
+    {
+      "id": "k4-r057",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{兄|あに}は、{大学|だいがく}で{日本|にほん}の{歴史|れきし}を==研究==しています。",
+      "choices": [
+        "けいきゅう",
+        "けんくう",
+        "げんきゅう",
+        "けんきゅう"
+      ],
+      "a": 3,
+      "fr": "Mon grand frère étudie l'histoire du Japon à l'université.",
+      "explain": "**{研究|けんきゅう}** : recherche (研 けん + 究 きゅう). けい : 研 ne se lit pas けい ; くう est la lecture de 空 ; げん : pas de dakuten. **〜を研究する** : faire des recherches sur. **で** : lieu.",
+      "notions": [
+        "研究 (lecture)",
+        "を〜する",
+        "で (lieu)"
+      ]
+    },
+    {
+      "id": "k4-r058",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{試験|しけん}の==もんだい==は、{難|むずか}しかったです。",
+      "choices": [
+        "門題",
+        "問題",
+        "問提",
+        "間題"
+      ],
+      "a": 1,
+      "fr": "Les questions de l'examen étaient difficiles.",
+      "explain": "**{問題|もんだい}** : question, problème (問 もん + 題 だい). 門 もん a la même lecture mais veut dire « porte » ; 間 かん/あいだ ; 提 てい ressemble à 題. **{難|むずか}しかった** : passé d'un adjectif en い.",
+      "notions": [
+        "問題 (kanji)",
+        "難しかった (passé adj-i)",
+        "試験の〜"
+      ]
+    },
+    {
+      "id": "k4-r059",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{先生|せんせい}の{質問|しつもん}に、==答えました==。",
+      "choices": [
+        "とうえました",
+        "こたいました",
+        "こたえました",
+        "あたえました"
+      ],
+      "a": 2,
+      "fr": "J'ai répondu à la question du professeur.",
+      "explain": "**{答|こた}える** : répondre. あたえる = {与|あた}える (donner). とう est la lecture on ({回答|かいとう}). こたいました : forme fausse. **〜に答える** : répondre à (particule に).",
+      "notions": [
+        "答える (lecture)",
+        "〜に答える",
+        "Vました"
+      ]
+    },
+    {
+      "id": "k4-r060",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{日本語|にほんご}の==ぶん==を{書|か}いてください。",
+      "choices": [
+        "父",
+        "分",
+        "又",
+        "文"
+      ],
+      "a": 3,
+      "fr": "Écrivez une phrase en japonais.",
+      "explain": "**{文|ぶん}** : phrase. 分 ぶん (partie) se lit pareil mais veut dire « partie, minute ». 父 ちち (père) et 又 また (de nouveau) ressemblent à 文. **〜を書く** ; **〜てください**.",
+      "notions": [
+        "文 (kanji)",
+        "を書く",
+        "〜てください"
+      ]
+    },
+    {
+      "id": "k4-r061",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{日本語|にほんご}の==漢字==は、{難|むずか}しいと{思|おも}います。",
+      "choices": [
+        "がんじ",
+        "かんず",
+        "かんし",
+        "かんじ"
+      ],
+      "a": 3,
+      "fr": "Je trouve que les kanji du japonais sont difficiles.",
+      "explain": "**{漢字|かんじ}** : kanji (漢 かん « Chine, Han » + 字 じ « caractère »). かんし : 字 ne se lit pas し ici ; がんじ : pas de dakuten sur 漢 ; かんず : 字 ne se lit pas ず. **〜と思う** : je trouve que.",
+      "notions": [
+        "漢字 (lecture)",
+        "〜と思います",
+        "難しい"
+      ]
+    },
+    {
+      "id": "k4-r062",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==えいご==で{話|はな}すことができますか。",
+      "choices": [
+        "央語",
+        "美語",
+        "英語",
+        "英話"
+      ],
+      "a": 2,
+      "fr": "Savez-vous parler anglais ?",
+      "explain": "**{英語|えいご}** : anglais (英 えい « Angleterre » + 語 ご « langue »). 央 おう (centre) est une partie de 映 mais pas de 英 ; 美 び (beau) ; 英話 : 話 se lit わ/はな(す), pas ご. **〜ことができる** : pouvoir. **で** : langue.",
+      "notions": [
+        "英語 (kanji)",
+        "ことができる",
+        "で (langue)"
+      ]
+    },
+    {
+      "id": "k4-r063",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==洋服==を{買|か}いに{行|い}きます。",
+      "choices": [
+        "ようぶく",
+        "ようふく",
+        "よふく",
+        "ゆうふく"
+      ],
+      "a": 1,
+      "fr": "Je vais acheter des vêtements.",
+      "explain": "**{洋服|ようふく}** : vêtements occidentaux (洋 よう « océan, occident » + 服 ふく « vêtement »). ようぶく : pas de dakuten ; よふく : 洋 est une lecture longue ; ゆうふく : faux. **Vに行く** : aller pour faire.",
+      "notions": [
+        "洋服 (lecture)",
+        "Vに行く",
+        "〜を買う"
+      ]
+    },
+    {
+      "id": "k4-r064",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==とけい==が、{止|と}まってしまいました。",
+      "choices": [
+        "時計",
+        "時針",
+        "時汁",
+        "特計"
+      ],
+      "a": 0,
+      "fr": "Ma montre s'est arrêtée (hélas).",
+      "explain": "**{時計|とけい}** : montre, horloge (時 と + 計 けい « mesurer »). 時針 じしん (aiguille des heures) est un autre mot ; 汁 しる (soupe) ressemble à 計 ; 特 とく ressemble à 時. **〜てしまう** : regret, fait accompli. **{止|と}まる** : s'arrêter.",
+      "notions": [
+        "時計 (kanji)",
+        "〜てしまう",
+        "止まる"
+      ]
+    },
+    {
+      "id": "k4-r065",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{父|ちち}は、==仕事==でとても{忙|いそが}しいです。",
+      "choices": [
+        "しこと",
+        "ししごと",
+        "しごと",
+        "しじ"
+      ],
+      "a": 2,
+      "fr": "Mon père est très occupé à cause de son travail.",
+      "explain": "**{仕事|しごと}** : travail (仕 し + 事 ごと, avec dakuten). しこと : sans dakuten (faux) ; しじ = {指示|しじ} / {支持|しじ} ; ししごと : faux. **〜で** : cause. **{忙|いそが}しい** : occupé.",
+      "notions": [
+        "仕事 (lecture)",
+        "で (cause)",
+        "忙しい"
+      ]
+    },
+    {
+      "id": "k4-r066",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{兄|あに}は、{銀行|ぎんこう}で==はたらいて==います。",
+      "choices": [
+        "重いて",
+        "働いて",
+        "労いて",
+        "動いて"
+      ],
+      "a": 1,
+      "fr": "Mon grand frère travaille dans une banque.",
+      "explain": "**{働|はたら}く** : travailler. 働 = 亻+ 動 : 動 うご(く) (bouger) en est la base, mais n'a pas la clé de la personne. 重 おも(い) (lourd), 労 ろう (peine, labeur) ressemblent. **で** : lieu de travail. **〜ている**.",
+      "notions": [
+        "働く (kanji)",
+        "で (lieu)",
+        "〜ている"
+      ]
+    },
+    {
+      "id": "k4-r067",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{店|みせ}の==店員==に{聞|き}いてみました。",
+      "choices": [
+        "てんえん",
+        "てんいん",
+        "てんいい",
+        "みせいん"
+      ],
+      "a": 1,
+      "fr": "J'ai demandé au vendeur du magasin.",
+      "explain": "**{店員|てんいん}** : employé de magasin (店 てん + 員 いん « membre »). みせ est le kun de 店 : on ne le mélange pas avec la lecture on 員 いん. てんえん : 員 ne se lit pas えん. **〜てみる** : essayer de. **に聞く** : demander à.",
+      "notions": [
+        "店員 (lecture)",
+        "〜てみる",
+        "に聞く"
+      ]
+    },
+    {
+      "id": "k4-r068",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{父|ちち}は、==こうじょう==で{車|くるま}を{作|つく}っています。",
+      "choices": [
+        "土場",
+        "公場",
+        "工場",
+        "工揚"
+      ],
+      "a": 2,
+      "fr": "Mon père fabrique des voitures dans une usine.",
+      "explain": "**{工場|こうじょう}** : usine (工 こう « travail manuel » + 場 じょう « lieu »). 公 こう (public) se lit pareil mais pas le bon sens ; 土 ど (terre) ressemble à 工 ; 揚 よう ressemble à 場. **で** : lieu ; **を作る**.",
+      "notions": [
+        "工場 (kanji)",
+        "で (lieu)",
+        "〜ている"
+      ]
+    },
+    {
+      "id": "k4-r069",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "この{国|くに}は、{米|こめ}を==生産==しています。",
+      "choices": [
+        "せいさん",
+        "せいざん",
+        "しょうさん",
+        "なまさん"
+      ],
+      "a": 0,
+      "fr": "Ce pays produit du riz.",
+      "explain": "**{生産|せいさん}** : production (生 せい + 産 さん). しょう est l'autre lecture on de 生 ({一生|いっしょう}) ; ざん : pas de dakuten ; なま est le kun de 生. **〜を生産する** : produire.",
+      "notions": [
+        "生産 (lecture)",
+        "を〜する",
+        "米"
+      ]
+    },
+    {
+      "id": "k4-r070",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{私|わたし}の==しゅじん==は、{先生|せんせい}です。",
+      "choices": [
+        "住人",
+        "王人",
+        "主人",
+        "注人"
+      ],
+      "a": 2,
+      "fr": "Mon mari est professeur.",
+      "explain": "**{主人|しゅじん}** : mari, maître (主 しゅ + 人 じん). 住人 じゅうにん (habitant) se lit autrement ; 注 ちゅう (b12) et 王 おう ressemblent à 主. **は〜です** : thème.",
+      "notions": [
+        "主人 (kanji)",
+        "は〜です",
+        "主 (しゅ)"
+      ]
+    },
+    {
+      "id": "k4-r071",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==医者==に、{薬|くすり}をもらいました。",
+      "choices": [
+        "いしゃ",
+        "いしゃく",
+        "いっしゃ",
+        "いじゃ"
+      ],
+      "a": 0,
+      "fr": "J'ai reçu des médicaments du médecin.",
+      "explain": "**{医者|いしゃ}** : médecin (医 い + 者 しゃ « personne »). いじゃ : pas de dakuten ; いっしゃ : pas de petit っ ; いしゃく : faux. **〜にもらう** : recevoir de quelqu'un.",
+      "notions": [
+        "医者 (lecture)",
+        "にもらう",
+        "薬"
+      ]
+    },
+    {
+      "id": "k4-r072",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{今|いま}の==じだい==は、とても{便利|べんり}です。",
+      "choices": [
+        "待代",
+        "持代",
+        "時代",
+        "時伐"
+      ],
+      "a": 2,
+      "fr": "L'époque actuelle est très pratique.",
+      "explain": "**{時代|じだい}** : époque (時 じ + 代 だい « génération »). 伐 ばつ (abattre) ressemble à 代. 持 et 待 ressemblent à 時 (même partie 寺) et ont d'autres lectures. **は〜です** : thème ; **{便利|べんり}** : pratique.",
+      "notions": [
+        "時代 (kanji)",
+        "は〜です",
+        "便利"
+      ]
+    },
+    {
+      "id": "k4-r073",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{明日|あした}は、==台風==が{来|く}るそうです。",
+      "choices": [
+        "たいふ",
+        "だいぷう",
+        "だいふう",
+        "たいふう"
+      ],
+      "a": 3,
+      "fr": "Il paraît qu'un typhon arrive demain.",
+      "explain": "**{台風|たいふう}** : typhon (台 たい + 風 ふう « vent »). だいふう : 台 se lit だい dans {台所|だいどころ} mais た dans ce mot. たいふ : 風 ふう (long). **〜そうです** : j'ai entendu dire que.",
+      "notions": [
+        "台風 (lecture)",
+        "そうです (ouï-dire)",
+        "来る"
+      ]
+    },
+    {
+      "id": "k4-r074",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{私|わたし}は、==どうぶつ==が{好|す}きです。",
+      "choices": [
+        "重物",
+        "働物",
+        "勤物",
+        "動物"
+      ],
+      "a": 3,
+      "fr": "J'aime les animaux.",
+      "explain": "**{動物|どうぶつ}** : animal (動 どう « bouger » + 物 ぶつ « chose »). 働 はたら(く) contient 動 mais veut dire « travailler ». 重 じゅう/おも(い), 勤 きん/つと(める) (être employé) ressemblent à 動. **〜が好きです**.",
+      "notions": [
+        "動物 (kanji)",
+        "〜が好きです",
+        "動 (どう)"
+      ]
+    },
+    {
+      "id": "k4-r075",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{母|はは}に==手紙==を{書|か}きます。",
+      "choices": [
+        "てかみ",
+        "しゅし",
+        "てがみ",
+        "てし"
+      ],
+      "a": 2,
+      "fr": "J'écris une lettre à ma mère.",
+      "explain": "**{手紙|てがみ}** : lettre (手 て + 紙 かみ → がみ, voisement). てかみ : sans dakuten (faux). しゅし = {趣旨|しゅし} (but). **に** : destinataire ; **を書く**.",
+      "notions": [
+        "手紙 (lecture)",
+        "に (destinataire)",
+        "を書く"
+      ]
+    },
+    {
+      "id": "k4-r076",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "この==かみ==に、{名前|なまえ}を{書|か}いてください。",
+      "choices": [
+        "神",
+        "髪",
+        "紙",
+        "組"
+      ],
+      "a": 2,
+      "fr": "Écrivez votre nom sur ce papier.",
+      "explain": "**{紙|かみ}** : papier. 神 かみ (dieu) et 髪 かみ (cheveux) se lisent pareil mais veulent dire autre chose ; 組 くみ (groupe) a la même clé 糸 que 紙. **この** + nom ; **〜てください**.",
+      "notions": [
+        "紙 (kanji)",
+        "〜てください",
+        "この + nom"
+      ]
+    },
+    {
+      "id": "k4-r077",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{今日|きょう}は、{父|ちち}の==代わり==に{来|き}ました。",
+      "choices": [
+        "だいわり",
+        "しろわり",
+        "かわり",
+        "よわり"
+      ],
+      "a": 2,
+      "fr": "Aujourd'hui, je suis venu à la place de mon père.",
+      "explain": "**{代|か}わり** : remplacement. 代 se lit だい (on) dans {時代|じだい} ; よ et しろ sont d'autres lectures de 代 ({代|よ}, {代|しろ}), pas ici. **〜の代わりに** : à la place de.",
+      "notions": [
+        "代わり (lecture)",
+        "の代わりに",
+        "来ました"
+      ]
+    },
+    {
+      "id": "k4-r078",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{好|す}きな==色==は、{何|なん}ですか。",
+      "choices": [
+        "しょく",
+        "いろう",
+        "いろ",
+        "しき"
+      ],
+      "a": 2,
+      "fr": "Quelle est ta couleur préférée ?",
+      "explain": "**{色|いろ}** : couleur. しき et しょく sont les lectures on ({景色|けしき}, {特色|とくしょく}). いろう : faux. **{好|す}きな + nom** : préféré (な-adjectif). **{何|なん}ですか** : question.",
+      "notions": [
+        "色 (lecture)",
+        "好きな + nom",
+        "何ですか"
+      ]
+    },
+    {
+      "id": "k4-r079",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{空|そら}が、==あかく==なりました。",
+      "choices": [
+        "黒く",
+        "亦く",
+        "赤く",
+        "青く"
+      ],
+      "a": 2,
+      "fr": "Le ciel est devenu rouge.",
+      "explain": "**{赤|あか}い** : rouge. 青 あお(い) = bleu ; 黒 くろ(い) = noir. 亦 えき (aussi) ressemble à 赤. **〜くなる** : devenir (adjectif en い).",
+      "notions": [
+        "赤い (kanji)",
+        "〜くなる (changement)",
+        "空"
+      ]
+    },
+    {
+      "id": "k4-r080",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==青空==の{下|した}で、{昼|ひる}ご{飯|はん}を{食|た}べました。",
+      "choices": [
+        "あおぞら",
+        "あおくう",
+        "あおそら",
+        "せいくう"
+      ],
+      "a": 0,
+      "fr": "J'ai déjeuné sous le ciel bleu.",
+      "explain": "**{青空|あおぞら}** : ciel bleu (青 あお + 空 そら → ぞら, voisement). あおそら : sans dakuten ; せいくう : lectures on (青 せい + 空 くう) ; あおくう : mélange faux. **〜の下で** : sous.",
+      "notions": [
+        "青空 (lecture)",
+        "〜の下で",
+        "昼ご飯"
+      ]
+    },
+    {
+      "id": "k4-r081",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==くろい==かばんは、{私|わたし}のです。",
+      "choices": [
+        "黒い",
+        "墨い",
+        "黙い",
+        "里い"
+      ],
+      "a": 0,
+      "fr": "Le sac noir est à moi.",
+      "explain": "**{黒|くろ}い** : noir. 黙 だま(る) (se taire) ressemble à 黒 (黒 + 犬). 里 さと (village) ressemble au haut de 黒. 墨 すみ (encre de Chine). **adjectif en い + nom** ; **〜は〜のです**.",
+      "notions": [
+        "黒い (kanji)",
+        "adjectif en い + nom",
+        "〜は〜のです"
+      ]
+    },
+    {
+      "id": "k4-r082",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "この{部屋|へや}は、==明るくて=={広|ひろ}いです。",
+      "choices": [
+        "あかるくて",
+        "めいるくて",
+        "あけるくて",
+        "あきらくて"
+      ],
+      "a": 0,
+      "fr": "Cette pièce est lumineuse et spacieuse.",
+      "explain": "**{明|あか}るい** : lumineux, clair. あける = {明|あ}ける (se lever, ouvrir). めい est la lecture on ({説明|せつめい}). あきら est un prénom. **〜くて** : relie deux adjectifs en い.",
+      "notions": [
+        "明るい (lecture)",
+        "〜くて (liaison)",
+        "広い"
+      ]
+    },
+    {
+      "id": "k4-r083",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==くらい=={部屋|へや}で、{本|ほん}を{読|よ}まないでください。",
+      "choices": [
+        "暁い",
+        "音い",
+        "暗い",
+        "闇い"
+      ],
+      "a": 2,
+      "fr": "Ne lisez pas dans une pièce sombre.",
+      "explain": "**{暗|くら}い** : sombre (日 « soleil » + 音 : le soleil qui ne se voit pas). 音 おん (son) en est une partie. 暁 あかつき (aube) ressemble à 暗. 闇 やみ (ténèbres). **〜ないでください** : ne … pas, s'il vous plaît.",
+      "notions": [
+        "暗い (kanji)",
+        "〜ないでください",
+        "adjectif en い + nom"
+      ]
+    },
+    {
+      "id": "k4-r084",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==春休み==に、{旅行|りょこう}します。",
+      "choices": [
+        "はるやすみ",
+        "はるやすむ",
+        "はるきゅうみ",
+        "しゅんやすみ"
+      ],
+      "a": 0,
+      "fr": "Pendant les vacances de printemps, je voyagerai.",
+      "explain": "**{春休|はるやす}み** : vacances de printemps (春 はる + 休み やすみ). しゅん est la lecture on de 春 ({青春|せいしゅん}). きゅうみ : 休 きゅう + み, mélange faux. やすむ : verbe, pas le nom. **に** : moment.",
+      "notions": [
+        "春休み (lecture)",
+        "に (moment)",
+        "旅行する"
+      ]
+    },
+    {
+      "id": "k4-r085",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==なつ==は、{海|うみ}へ{行|い}きたいです。",
+      "choices": [
+        "夏",
+        "憂",
+        "復",
+        "変"
+      ],
+      "a": 0,
+      "fr": "En été, je veux aller à la mer.",
+      "explain": "**{夏|なつ}** : été (夏 か). 変 へん/か(わる) (changer) : 変 se lit か en kun, mais ça veut dire « changer » ; 憂 ゆう (tristesse), 復 ふく (retour) ressemblent à 夏. **〜たい** : vouloir. **へ行く**.",
+      "notions": [
+        "夏 (kanji)",
+        "〜たい",
+        "海へ行く"
+      ]
+    },
+    {
+      "id": "k4-r086",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==秋風==が、{気持|きも}ちいいです。",
+      "choices": [
+        "あきかじ",
+        "あきふう",
+        "しゅうかぜ",
+        "あきかぜ"
+      ],
+      "a": 3,
+      "fr": "Le vent d'automne est agréable.",
+      "explain": "**{秋風|あきかぜ}** : vent d'automne (秋 あき + 風 かぜ). あきふう : 風 se lit ふう dans {台風|たいふう}, pas ici. しゅうかぜ : mélange on-kun. かじ : 風 se lit かぜ → ぜ, pas じ. **〜が気持ちいい** : être agréable.",
+      "notions": [
+        "秋風 (lecture)",
+        "〜が気持ちいい",
+        "風 (かぜ・ふう)"
+      ]
+    },
+    {
+      "id": "k4-r087",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==ふゆ==は{寒|さむ}いから、{毎朝|まいあさ}{起|お}きるのがつらいです。",
+      "choices": [
+        "条",
+        "冷",
+        "各",
+        "冬"
+      ],
+      "a": 3,
+      "fr": "L'hiver, il fait froid, alors se lever chaque matin est pénible.",
+      "explain": "**{冬|ふゆ}** : hiver (冬 とう). 各 かく (chaque) et 条 じょう (article) ressemblent à 冬. 冷 れい/つめ(たい) (froid au toucher) a la clé 冫 mais autre sens. **〜から** : raison ; **〜のがつらい**.",
+      "notions": [
+        "冬 (kanji)",
+        "〜から (raison)",
+        "〜のがつらい"
+      ]
+    },
+    {
+      "id": "k4-r088",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{今日|きょう}は、==暑くて==、{何|なに}もしたくないです。",
+      "choices": [
+        "あたたかくて",
+        "あつくて",
+        "さむくて",
+        "つめたくて"
+      ],
+      "a": 1,
+      "fr": "Aujourd'hui, il fait chaud et je n'ai envie de rien faire.",
+      "explain": "**{暑|あつ}い** : chaud (météo). さむい = {寒|さむ}い (froid, météo) ; つめたい = {冷|つめ}たい (froid au toucher) ; あたたかい = {暖|あたた}かい (doux). **〜くて** : cause ; **〜たくない** : ne pas vouloir.",
+      "notions": [
+        "暑い (lecture)",
+        "〜くて (cause)",
+        "〜たくない"
+      ]
+    },
+    {
+      "id": "k4-r089",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{山|やま}の{上|うえ}は==さむい==ですから、{上着|うわぎ}を{持|も}って{行|い}きましょう。",
+      "choices": [
+        "暑い",
+        "寒い",
+        "塞い",
+        "寝い"
+      ],
+      "a": 1,
+      "fr": "Il fait froid en haut de la montagne : emportons une veste.",
+      "explain": "**{寒|さむ}い** : froid (météo). 暑 あつ(い) = chaud, le contraire. 塞 さい (boucher) et 寝 ね(る) (dormir) ressemblent à 寒 (même toit 宀). **〜ですから** : donc ; **〜ていく** : emporter.",
+      "notions": [
+        "寒い (kanji)",
+        "〜ですから",
+        "〜ていく"
+      ]
+    },
+    {
+      "id": "k4-r090",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{毎日|まいにち}、==昼休み==に{散歩|さんぽ}します。",
+      "choices": [
+        "ちゅうやすみ",
+        "ひるきゅうみ",
+        "ひるやすみ",
+        "ひるやすむ"
+      ],
+      "a": 2,
+      "fr": "Tous les jours, je me promène pendant la pause de midi.",
+      "explain": "**{昼休|ひるやす}み** : pause de midi (昼 ひる + 休み やすみ). ちゅう est la lecture on de 昼 ({昼食|ちゅうしょく}). きゅうみ : mélange faux. やすむ : verbe. **に** : moment ; **{散歩|さんぽ}する** : se promener.",
+      "notions": [
+        "昼休み (lecture)",
+        "に (moment)",
+        "散歩する"
+      ]
+    },
+    {
+      "id": "k4-r091",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==ゆうがた==から、{雨|あめ}が{降|ふ}るでしょう。",
+      "choices": [
+        "夜方",
+        "外方",
+        "多方",
+        "夕方"
+      ],
+      "a": 3,
+      "fr": "Il va probablement pleuvoir à partir de ce soir.",
+      "explain": "**{夕方|ゆうがた}** : soirée (夕 ゆう « soir » + 方 がた). 夜 よる (nuit) ; 外 そと/がい et 多 た ressemblent à 夕 (traits de 夕). **〜でしょう** : probablement ; **〜から** : à partir de.",
+      "notions": [
+        "夕方 (kanji)",
+        "でしょう (conjecture)",
+        "〜から (début)"
+      ]
+    },
+    {
+      "id": "k4-r092",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==今夜==は、{友達|ともだち}と{晩|ばん}ご{飯|はん}を{食|た}べます。",
+      "choices": [
+        "こんや",
+        "きんや",
+        "こんよる",
+        "いまよる"
+      ],
+      "a": 0,
+      "fr": "Ce soir, je dîne avec un ami.",
+      "explain": "**{今夜|こんや}** : ce soir (今 こん + 夜 や). こんよる / いまよる : 夜 se lit よる seul, pas dans 今夜. きんや : 今 se lit きん dans d'autres mots ({今日|きょう}). **と** : avec.",
+      "notions": [
+        "今夜 (lecture)",
+        "と (avec)",
+        "夜 (や・よる)"
+      ]
+    },
+    {
+      "id": "k4-r093",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==かぜ==が{強|つよ}いので、{傘|かさ}が{使|つか}えません。",
+      "choices": [
+        "嵐",
+        "凧",
+        "風",
+        "凪"
+      ],
+      "a": 2,
+      "fr": "Le vent est fort, donc on ne peut pas utiliser de parapluie.",
+      "explain": "**{風|かぜ}** : vent (風 ふう). 嵐 あらし = tempête ; 凧 たこ = cerf-volant ; 凪 なぎ = accalmie : trois mots proches du vent. (かぜ peut aussi s'écrire {風邪|かぜ}, un rhume, mais le contexte est le vent.) **〜ので** ; **{使|つか}えません** : potentiel négatif.",
+      "notions": [
+        "風 (kanji)",
+        "〜ので",
+        "使えない (potentiel)"
+      ]
+    },
+    {
+      "id": "k4-r094",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{来年|らいねん}、==海外==で{働|はたら}くつもりです。",
+      "choices": [
+        "かいそと",
+        "かいがい",
+        "うみがい",
+        "かいげ"
+      ],
+      "a": 1,
+      "fr": "L'an prochain, je compte travailler à l'étranger.",
+      "explain": "**{海外|かいがい}** : étranger, outre-mer (海 かい + 外 がい, voisement). かいげ : 外 ne se lit pas げ ici ({外科|げか}) ; うみ est le kun de 海, そと celui de 外 : pas de mélange. **〜つもり** ; **で** : lieu.",
+      "notions": [
+        "海外 (lecture)",
+        "つもり",
+        "で (lieu)"
+      ]
+    },
+    {
+      "id": "k4-r095",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==ぎゅうにく==より、{鳥肉|とりにく}のほうが{好|す}きです。",
+      "choices": [
+        "牛肉",
+        "午肉",
+        "半肉",
+        "生肉"
+      ],
+      "a": 0,
+      "fr": "Je préfère le poulet au bœuf.",
+      "explain": "**{牛肉|ぎゅうにく}** : bœuf (牛 ぎゅう « vache » + 肉 にく). 午 ご (midi) ressemble à 牛 ; 半 はん (moitié) aussi ; 生 なま (cru) : 生肉 なまにく (viande crue) est un autre mot. **A より B のほうが** : B plutôt que A.",
+      "notions": [
+        "牛肉 (kanji)",
+        "より〜のほうが",
+        "鳥肉"
+      ]
+    },
+    {
+      "id": "k4-r096",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==小鳥==が、{歌|うた}っています。",
+      "choices": [
+        "こどり",
+        "しょうちょう",
+        "おどり",
+        "ことり"
+      ],
+      "a": 3,
+      "fr": "Un petit oiseau chante.",
+      "explain": "**{小鳥|ことり}** : petit oiseau (小 こ + 鳥 とり). しょうちょう : lectures on (小 しょう + 鳥 ちょう). こどり : pas de voisement. おどり = {踊|おど}り (danse). **〜ている** : action en cours.",
+      "notions": [
+        "小鳥 (lecture)",
+        "〜ている",
+        "歌う"
+      ]
+    },
+    {
+      "id": "k4-r097",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{毎朝|まいあさ}、==おちゃ==を{飲|の}んでから{出|で}かけます。",
+      "choices": [
+        "お菜",
+        "お葉",
+        "お茶",
+        "お荼"
+      ],
+      "a": 2,
+      "fr": "Tous les matins, je bois du thé avant de sortir.",
+      "explain": "**お{茶|ちゃ}** : thé (茶 ちゃ). 荼 (un autre kanji) ressemble à 茶 mais n'a pas le sens de « thé ». 菜 さい (légume) a la même clé 艹. 葉 は/よう (feuille) : on parle des feuilles de thé, mais le mot est お茶. **〜てから** : après avoir ; **{出|で}かける** : sortir.",
+      "notions": [
+        "お茶 (kanji)",
+        "〜てから",
+        "出かける"
+      ]
+    },
+    {
+      "id": "k4-r098",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{母|はは}は、==料理==が{上手|じょうず}です。",
+      "choices": [
+        "りょり",
+        "ろうり",
+        "りょうり",
+        "りゅうり"
+      ],
+      "a": 2,
+      "fr": "Ma mère cuisine bien.",
+      "explain": "**{料理|りょうり}** : cuisine, plat (料 りょう « matière » + 理 り « raison »). りょり : il manque le son long う ; りゅうり : りゅう est la lecture de 流/竜 ; ろうり : faux. **〜は〜が上手です** : être bon en.",
+      "notions": [
+        "料理 (lecture)",
+        "〜が上手です",
+        "は (thème)"
+      ]
+    },
+    {
+      "id": "k4-r099",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{遅|おく}れた==理由==を、{教|おし}えてください。",
+      "choices": [
+        "りゅう",
+        "しゆう",
+        "りゆう",
+        "りよう"
+      ],
+      "a": 2,
+      "fr": "Dites-moi la raison de votre retard.",
+      "explain": "**{理由|りゆう}** : raison (理 り + 由 ゆう). りよう = {利用|りよう} (usage) ou {理容|りよう} ; りゅう = {流|りゅう} ou {竜|りゅう} ; しゆう : 理 se lit り. **〜てください** ; **{遅|おく}れる** : être en retard.",
+      "notions": [
+        "理由 (lecture)",
+        "〜てください",
+        "〜た + 名詞"
+      ]
+    },
+    {
+      "id": "k4-r100",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{友達|ともだち}の==子犬==は、{小|ちい}さくて、かわいいです。",
+      "choices": [
+        "こけん",
+        "こいぬ",
+        "しいぬ",
+        "ごいぬ"
+      ],
+      "a": 1,
+      "fr": "Le chiot de mon ami est petit et mignon.",
+      "explain": "**{子犬|こいぬ}** : chiot (子 こ + 犬 いぬ). こけん : 犬 se lit けん dans {番犬|ばんけん}, pas ici. ごいぬ : pas de dakuten. しいぬ : 子 し est la lecture on ({様子|ようす} → autre). **〜くて** : relie deux adjectifs en い.",
+      "notions": [
+        "子犬 (lecture)",
+        "〜くて (liaison)",
+        "かわいい"
+      ]
+    },
+    {
+      "id": "k4-r101",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{夜|よる}は、==おんがく==を{聞|き}きながら{勉強|べんきょう}します。",
+      "choices": [
+        "音薬",
+        "音学",
+        "暗楽",
+        "音楽"
+      ],
+      "a": 3,
+      "fr": "Le soir, j'étudie en écoutant de la musique.",
+      "explain": "**{音楽|おんがく}** : musique (音 おん « son » + 楽 がく « plaisir »). 薬 やく/くすり (médicament) ressemble à 楽 ; 暗 あん ressemble à 音 ; 学 がく (étude) se lit pareil que 楽. **〜ながら** : en faisant.",
+      "notions": [
+        "音楽 (kanji)",
+        "〜ながら",
+        "聞く"
+      ]
+    },
+    {
+      "id": "k4-r102",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{妹|いもうと}は、==歌手==になりたいと{言|い}っています。",
+      "choices": [
+        "うたしゅ",
+        "かしゅう",
+        "うたて",
+        "かしゅ"
+      ],
+      "a": 3,
+      "fr": "Ma petite sœur dit qu'elle veut devenir chanteuse.",
+      "explain": "**{歌手|かしゅ}** : chanteur (歌 か « chanson » + 手 しゅ « personne douée »). うた est le kun de 歌, qu'on ne mélange pas avec la lecture on 手 しゅ. かしゅう = {歌集|かしゅう} (recueil de poèmes). **〜になりたい** ; **〜と言う**.",
+      "notions": [
+        "歌手 (lecture)",
+        "〜になりたい",
+        "〜と言う"
+      ]
+    },
+    {
+      "id": "k4-r103",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{来月|らいげつ}、{家族|かぞく}と==りょこう==する{予定|よてい}です。",
+      "choices": [
+        "旅工",
+        "旅行",
+        "旅衍",
+        "族行"
+      ],
+      "a": 1,
+      "fr": "Le mois prochain, je prévois de voyager avec ma famille.",
+      "explain": "**{旅行|りょこう}** : voyage (旅 りょ « voyage » + 行 こう « aller »). 族 ぞく (famille, clan) ressemble à 旅 (même clé 方). 工 こう se lit pareil que 行 mais est un autre kanji. **〜予定です** : prévoir de ; **と** : avec.",
+      "notions": [
+        "旅行 (kanji)",
+        "〜予定です",
+        "と (avec)"
+      ]
+    },
+    {
+      "id": "k4-r104",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{寒|さむ}いので、==体==に{気|き}をつけてください。",
+      "choices": [
+        "ほね",
+        "てい",
+        "からだ",
+        "たい"
+      ],
+      "a": 2,
+      "fr": "Il fait froid, faites attention à votre santé.",
+      "explain": "**{体|からだ}** : corps. たい est la lecture on ({体育|たいいく}). てい = {体裁|ていさい}. ほね = {骨|ほね} (os). **{気|き}をつける** : faire attention. **〜ので** : raison.",
+      "notions": [
+        "体 (lecture)",
+        "気をつける",
+        "〜ので"
+      ]
+    },
+    {
+      "id": "k4-r105",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==あたま==が{痛|いた}いので、{薬|くすり}を{飲|の}みました。",
+      "choices": [
+        "顔",
+        "頭",
+        "須",
+        "頁"
+      ],
+      "a": 1,
+      "fr": "J'avais mal à la tête, alors j'ai pris un médicament.",
+      "explain": "**{頭|あたま}** : tête (頭 とう/ず). 顔 かお = visage ; 須 す et 頁 ページ ont la clé 頁 comme 頭 et 顔. **〜ので** : raison ; **{飲|の}む** : prendre (un médicament).",
+      "notions": [
+        "頭 (kanji)",
+        "〜ので",
+        "薬を飲む"
+      ]
+    },
+    {
+      "id": "k4-r106",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{友達|ともだち}の==顔==を{見|み}て、{安心|あんしん}しました。",
+      "choices": [
+        "かお",
+        "がん",
+        "くび",
+        "めん"
+      ],
+      "a": 0,
+      "fr": "J'ai vu le visage de mon ami et j'ai été rassuré.",
+      "explain": "**{顔|かお}** : visage. がん est la lecture on ({顔色|がんしょく}). くび = {首|くび} (cou). めん = {面|めん} (face). **Vて** : cause / enchaînement ; **{安心|あんしん}する** : être rassuré.",
+      "notions": [
+        "顔 (lecture)",
+        "Vて (cause)",
+        "安心する"
+      ]
+    },
+    {
+      "id": "k4-r107",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==くび==を{回|まわ}すと、{気持|きも}ちがいいです。",
+      "choices": [
+        "道",
+        "首",
+        "百",
+        "自"
+      ],
+      "a": 1,
+      "fr": "Quand on tourne le cou, c'est agréable.",
+      "explain": "**{首|くび}** : cou (首 しゅ). 道 みち contient 首 (mais veut dire « chemin »). 自 じ (soi) et 百 ひゃく (cent) ressemblent à 首. **〜と** : condition générale ; **{回|まわ}す** : faire tourner.",
+      "notions": [
+        "首 (kanji)",
+        "〜と (condition)",
+        "〜がいい"
+      ]
+    },
+    {
+      "id": "k4-r108",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==心配==しないでください。",
+      "choices": [
+        "しんはい",
+        "こころぱい",
+        "しんばい",
+        "しんぱい"
+      ],
+      "a": 3,
+      "fr": "Ne vous inquiétez pas.",
+      "explain": "**{心配|しんぱい}** : inquiétude (心 しん « cœur » + 配 はい → ぱい, après ん). しんはい : sans le ぱ (faux) ; しんばい : dakuten au lieu du handakuten ; ころ est le kun de 心. **〜ないでください**.",
+      "notions": [
+        "心配 (lecture)",
+        "〜ないでください",
+        "心配する"
+      ]
+    },
+    {
+      "id": "k4-r109",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==こえ==が{小|ちい}さくて、よく{聞|き}こえません。",
+      "choices": [
+        "声",
+        "戸",
+        "売",
+        "吉"
+      ],
+      "a": 0,
+      "fr": "Sa voix est petite, on ne l'entend pas bien.",
+      "explain": "**{声|こえ}** : voix (声 せい). 売 う(る) (vendre), 戸 と (porte) et 吉 きち (chance) ressemblent à 声 (le haut). **〜くて** : cause ; **{聞|き}こえる** : s'entendre.",
+      "notions": [
+        "声 (kanji)",
+        "〜くて (cause)",
+        "聞こえる"
+      ]
+    },
+    {
+      "id": "k4-r110",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{弟|おとうと}は、==病気==で{学校|がっこう}を{休|やす}みました。",
+      "choices": [
+        "ひょうき",
+        "びょうき",
+        "へいき",
+        "びょうけ"
+      ],
+      "a": 1,
+      "fr": "Mon petit frère était malade et a manqué l'école.",
+      "explain": "**{病気|びょうき}** : maladie (病 びょう + 気 き). へいき = {平気|へいき} (indifférent, calme). ひょうき : pas de dakuten. びょうけ : 気 se lit け dans {気配|けはい}. **〜で** : cause ; **{休|やす}む** : s'absenter.",
+      "notions": [
+        "病気 (lecture)",
+        "で (cause)",
+        "休む"
+      ]
+    },
+    {
+      "id": "k4-r111",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==くすり==を{飲|の}んで、ゆっくり{休|やす}んでください。",
+      "choices": [
+        "葉",
+        "楽",
+        "薬",
+        "率"
+      ],
+      "a": 2,
+      "fr": "Prenez ce médicament et reposez-vous bien.",
+      "explain": "**{薬|くすり}** : médicament (薬 やく). 楽 らく/たの(しい) (agréable) est une partie de 薬 ; 葉 は (feuille) a aussi la clé 艹 ; 率 りつ ressemble en bas. **Vて、Vてください** : deux actions demandées.",
+      "notions": [
+        "薬 (kanji)",
+        "Vて、Vてください",
+        "薬を飲む"
+      ]
+    },
+    {
+      "id": "k4-r112",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{去年|きょねん}、{飼|か}っていた{犬|いぬ}が==死んで==しまいました。",
+      "choices": [
+        "しぬて",
+        "しにて",
+        "しって",
+        "しんで"
+      ],
+      "a": 3,
+      "fr": "L'an dernier, le chien que j'avais est mort.",
+      "explain": "**{死|し}ぬ** : mourir. Verbe en ぬ : ぬ → んで (しんで). しぬて / しにて : formes fausses. しって = {知|し}って (savoir). **〜てしまう** : fait accompli (triste).",
+      "notions": [
+        "死ぬ (lecture)",
+        "Vて (ぬ→んで)",
+        "〜てしまう"
+      ]
+    },
+    {
+      "id": "k4-r113",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==げんき==な{顔|かお}を{見|み}て、うれしくなりました。",
+      "choices": [
+        "無気",
+        "玩気",
+        "完気",
+        "元気"
+      ],
+      "a": 3,
+      "fr": "En voyant un visage plein d'énergie, je suis devenu content.",
+      "explain": "**{元気|げんき}** : en forme (元 げん + 気 き). 完 かん (complet) et 玩 がん (jouer) ressemblent à 元 (haut du kanji). 無 む (sans) : 無気 n'existe pas dans ce sens. **な + nom** ; **〜くなる**.",
+      "notions": [
+        "元気 (kanji)",
+        "な + 名詞",
+        "〜くなる"
+      ]
+    },
+    {
+      "id": "k4-r114",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{二人|ふたり}で==力==を{合|あ}わせて、{働|はたら}きましょう。",
+      "choices": [
+        "ちが",
+        "りょく",
+        "ちから",
+        "りき"
+      ],
+      "a": 2,
+      "fr": "Unissons nos forces et travaillons ensemble.",
+      "explain": "**{力|ちから}** : force. りき est une lecture on ({力士|りきし} = lutteur de sumo). りょく ({努力|どりょく}) : mot composé. **{力|ちから}を{合|あ}わせる** : unir ses forces. **〜ましょう** : proposition.",
+      "notions": [
+        "力 (lecture)",
+        "力を合わせる",
+        "〜ましょう"
+      ]
+    },
+    {
+      "id": "k4-r115",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==あに==は、{私|わたし}より{五|いつ}つ{上|うえ}です。",
+      "choices": [
+        "児",
+        "况",
+        "兄",
+        "見"
+      ],
+      "a": 2,
+      "fr": "Mon grand frère a cinq ans de plus que moi.",
+      "explain": "**{兄|あに}** : mon grand frère (兄 けい/きょう, dans {兄弟|きょうだい}). 児 じ (enfant) et 况 きょう ressemblent à 兄. 見 み(る) (voir). **A より B** : B plus que A ; **〜つ** : comptage.",
+      "notions": [
+        "兄 (kanji)",
+        "より (comparaison)",
+        "〜つ (âge)"
+      ]
+    },
+    {
+      "id": "k4-r116",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{私|わたし}には、==弟==が{二人|ふたり}います。",
+      "choices": [
+        "おとうと",
+        "だい",
+        "てい",
+        "おとと"
+      ],
+      "a": 0,
+      "fr": "J'ai deux petits frères.",
+      "explain": "**{弟|おとうと}** : petit frère. てい et だい sont les lectures on ({兄弟|きょうだい}, {弟子|でし}). おとと : forme fausse. **〜には〜がいる** : posséder (êtres vivants). **〜人** : compteur.",
+      "notions": [
+        "弟 (lecture)",
+        "〜には〜がいる",
+        "〜人"
+      ]
+    },
+    {
+      "id": "k4-r117",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==いもうと==は、{十歳|じゅっさい}です。",
+      "choices": [
+        "未",
+        "姉",
+        "妹",
+        "味"
+      ],
+      "a": 2,
+      "fr": "Ma petite sœur a dix ans.",
+      "explain": "**{妹|いもうと}** : petite sœur (妹 まい). 姉 あね = grande sœur ; 未 み et 味 み (goût) ressemblent à la partie droite de 妹. **{十歳|じゅっさい}** : 10 ans (小さい っ).",
+      "notions": [
+        "妹 (kanji)",
+        "歳 (âge)",
+        "は〜です"
+      ]
+    },
+    {
+      "id": "k4-r118",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==姉==は、{結婚|けっこん}して{京都|きょうと}に{住|す}んでいます。",
+      "choices": [
+        "し",
+        "いもうと",
+        "ねえ",
+        "あね"
+      ],
+      "a": 3,
+      "fr": "Ma grande sœur est mariée et habite à Kyoto.",
+      "explain": "**{姉|あね}** : ma grande sœur. いもうと = {妹|いもうと}. し est la lecture on ({姉妹|しまい}). ねえ : on dit お{姉|ねえ}さん pour la sœur d'autrui. **〜に住んでいる** : habiter.",
+      "notions": [
+        "姉 (lecture)",
+        "〜に住んでいる",
+        "結婚する"
+      ]
+    },
+    {
+      "id": "k4-r119",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==親切==な{人|ひと}に、{道|みち}を{教|おし}えてもらいました。",
+      "choices": [
+        "しんきり",
+        "おやせつ",
+        "ちかせつ",
+        "しんせつ"
+      ],
+      "a": 3,
+      "fr": "Une personne aimable m'a indiqué le chemin.",
+      "explain": "**{親切|しんせつ}** : gentil (親 しん + 切 せつ). おや est le kun de 親 (parent) ; ちか est celui de 親しい (proche) ; きり est le kun de 切. **な + nom** ; **〜てもらう** : recevoir un service.",
+      "notions": [
+        "親切 (lecture)",
+        "〜てもらう",
+        "な + 名詞"
+      ]
+    },
+    {
+      "id": "k4-r120",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==かぞく==は、{何人|なんにん}ですか。",
+      "choices": [
+        "家旅",
+        "家疾",
+        "家庭",
+        "家族"
+      ],
+      "a": 3,
+      "fr": "Combien de personnes y a-t-il dans votre famille ?",
+      "explain": "**{家族|かぞく}** : famille (家 か + 族 ぞく « clan »). 旅 りょ (voyage) ressemble à 族. 家庭 かてい (foyer) est un vrai mot mais se lit かてい. 疾 しつ ressemble à 族. **{何人|なんにん}** : combien de personnes.",
+      "notions": [
+        "家族 (kanji)",
+        "何人 (compteur)",
+        "〜ですか"
+      ]
+    },
+    {
+      "id": "k4-r121",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "ここに==住所==と{名前|なまえ}を{書|か}いてください。",
+      "choices": [
+        "じゅうしょ",
+        "すみしょ",
+        "じゅしょ",
+        "ちゅうしょ"
+      ],
+      "a": 0,
+      "fr": "Écrivez ici votre adresse et votre nom.",
+      "explain": "**{住所|じゅうしょ}** : adresse (住 じゅう + 所 しょ). じゅしょ : il manque le son long う. すみ est le kun de 住 ({住|す}む). ちゅうしょ : 注 ちゅう (注意) ressemble à 住 mais est un autre kanji. **〜てください**.",
+      "notions": [
+        "住所 (lecture)",
+        "〜てください",
+        "と (liste)"
+      ]
+    },
+    {
+      "id": "k4-r122",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{新|あたら}しい==ふく==を{買|か}いたいです。",
+      "choices": [
+        "肌",
+        "服",
+        "朋",
+        "腹"
+      ],
+      "a": 1,
+      "fr": "Je voudrais acheter des vêtements neufs.",
+      "explain": "**{服|ふく}** : vêtement. 腹 ふく (ventre) se lit aussi ふく (lecture on dans {空腹|くうふく}) mais est un autre mot. 朋 ほう (ami) et 肌 はだ (peau) ressemblent à 服 (clé 月). **〜たい** ; **{新|あたら}しい + nom**.",
+      "notions": [
+        "服 (kanji)",
+        "〜たい",
+        "新しい + 名詞"
+      ]
+    },
+    {
+      "id": "k4-r123",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==自分==で{作|つく}ったケーキです。",
+      "choices": [
+        "じっぷん",
+        "じふん",
+        "しぶん",
+        "じぶん"
+      ],
+      "a": 3,
+      "fr": "C'est un gâteau que j'ai fait moi-même.",
+      "explain": "**{自分|じぶん}** : soi-même (自 じ + 分 ぶん). しぶん : 自 se lit じ (pas し) ; じふん / じっぷん : 分 se lit ふん/ぷん pour les minutes, pas ici. **〜で** : par soi-même ; **{作|つく}った + nom**.",
+      "notions": [
+        "自分 (lecture)",
+        "自分で",
+        "〜た + 名詞"
+      ]
+    },
+    {
+      "id": "k4-r124",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "ここは、==ゆうめい==な{店|みせ}ですよ。",
+      "choices": [
+        "友名",
+        "有名",
+        "勇名",
+        "右名"
+      ],
+      "a": 1,
+      "fr": "C'est un magasin célèbre, tu sais !",
+      "explain": "**{有名|ゆうめい}** : célèbre (有 ゆう « avoir » + 名 めい « nom »). 友 ゆう (ami) se lit pareil ; 右 ゆう (lecture rare, ex. {左右|さゆう}) et 勇 ゆう (courage) aussi. **な-adjectif + nom** ; **〜ですよ** : information nouvelle.",
+      "notions": [
+        "有名 (kanji)",
+        "な + 名詞",
+        "〜ですよ"
+      ]
+    },
+    {
+      "id": "k4-r125",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "この{機械|きかい}は、==便利==ですね。",
+      "choices": [
+        "べんり",
+        "べんいり",
+        "へんり",
+        "びんり"
+      ],
+      "a": 0,
+      "fr": "Cet appareil est pratique, n'est-ce pas ?",
+      "explain": "**{便利|べんり}** : pratique (便 べん + 利 り). びん est l'autre lecture de 便 ({郵便|ゆうびん}). へんり : faux. べんいり : mot inventé. **な-adjectif** ; **〜ね** : confirmation.",
+      "notions": [
+        "便利 (lecture)",
+        "な-adjectif",
+        "〜ね"
+      ]
+    },
+    {
+      "id": "k4-r126",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{授業|じゅぎょう}が==はじまる=={前|まえ}に、{教室|きょうしつ}に{入|はい}りました。",
+      "choices": [
+        "治まる",
+        "始まる",
+        "姉まる",
+        "台まる"
+      ],
+      "a": 1,
+      "fr": "Je suis entré dans la salle avant le début du cours.",
+      "explain": "**{始|はじ}まる** : commencer (intransitif). 治 おさ(まる) (se calmer) a la même partie 台 ; 姉 し/あね ressemble à 始 ; 台 だい ressemble à la partie droite. **〜前に** : avant ; **に入る** : entrer.",
+      "notions": [
+        "始まる (kanji)",
+        "〜前に",
+        "入る"
+      ]
+    },
+    {
+      "id": "k4-r127",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{会議|かいぎ}が==終わって==から、{帰|かえ}ります。",
+      "choices": [
+        "おわって",
+        "おえて",
+        "ついわって",
+        "しゅうわって"
+      ],
+      "a": 0,
+      "fr": "Je rentrerai après la fin de la réunion.",
+      "explain": "**{終|お}わる** : se terminer (intransitif). おえる = {終|お}える (finir quelque chose, transitif) : forme écrite 終えて. しゅう est la lecture on ({終了|しゅうりょう}). **〜てから** : après que.",
+      "notions": [
+        "終わる (lecture)",
+        "〜てから",
+        "自動詞 終わる / 他動詞 終える"
+      ]
+    },
+    {
+      "id": "k4-r128",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "この{機械|きかい}は、{電気|でんき}で==うごき==ます。",
+      "choices": [
+        "動き",
+        "働き",
+        "勤き",
+        "重き"
+      ],
+      "a": 0,
+      "fr": "Cet appareil fonctionne à l'électricité.",
+      "explain": "**{動|うご}く** : bouger, fonctionner. 働 はたら(く) = travailler (contient 動). 勤 つと(める) (être employé) et 重 おも(い) ressemblent à 動. **で** : moyen (électricité).",
+      "notions": [
+        "動く (kanji)",
+        "で (moyen)",
+        "〜ます"
+      ]
+    },
+    {
+      "id": "k4-r129",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{私|わたし}と{弟|おとうと}は、==同じ=={学校|がっこう}に{通|かよ}っています。",
+      "choices": [
+        "どうじ",
+        "おなし",
+        "ともじ",
+        "おなじ"
+      ],
+      "a": 3,
+      "fr": "Mon petit frère et moi allons à la même école.",
+      "explain": "**{同|おな}じ** : même, identique. どう est la lecture on ({同時|どうじ}). ともじ : faux. おなし : sans じ (faux). **同じ + nom** : on dit 同じ学校, sans な (contrairement aux autres な-adjectifs). **{通|かよ}う** : fréquenter.",
+      "notions": [
+        "同じ (lecture)",
+        "同じ + 名詞 (sans な)",
+        "通う"
+      ]
+    },
+    {
+      "id": "k4-r130",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==べつ==の{日|ひ}に、もう{一度|いちど}{来|き}てください。",
+      "choices": [
+        "列",
+        "刊",
+        "利",
+        "別"
+      ],
+      "a": 3,
+      "fr": "Revenez un autre jour, s'il vous plaît.",
+      "explain": "**{別|べつ}** : autre, séparé (別 わか(れる)). 利 り (profit) et 列 れつ (rang) ressemblent à la partie droite 刂. 刊 かん (publication). **{別|べつ}の + nom** : un autre ; **もう{一度|いちど}** : encore une fois.",
+      "notions": [
+        "別 (kanji)",
+        "もう一度",
+        "〜てください"
+      ]
+    },
+    {
+      "id": "k4-r131",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{彼|かれ}は{来|こ}ないと、==思います==。",
+      "choices": [
+        "かんがえます",
+        "おもえます",
+        "しいます",
+        "おもいます"
+      ],
+      "a": 3,
+      "fr": "Je pense qu'il ne viendra pas.",
+      "explain": "**{思|おも}う** : penser, croire. かんがえる = {考|かんが}える (réfléchir). しいます : 思 se lit し dans {思想|しそう}, pas ici. おもえます = potentiel (pouvoir penser). **〜と思う** : je pense que ; ici avec la forme neutre négative.",
+      "notions": [
+        "思う (lecture)",
+        "〜と思う",
+        "来ない (forme neutre)"
+      ]
+    },
+    {
+      "id": "k4-r132",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{答|こた}える{前|まえ}に、よく==かんがえて==ください。",
+      "choices": [
+        "孝えて",
+        "者えて",
+        "老えて",
+        "考えて"
+      ],
+      "a": 3,
+      "fr": "Réfléchissez bien avant de répondre.",
+      "explain": "**{考|かんが}える** : réfléchir (考 こう). 老 ろう (vieux), 孝 こう (piété filiale) et 者 しゃ (personne) ressemblent à 考. **〜前に** : avant de ; **〜てください**.",
+      "notions": [
+        "考える (kanji)",
+        "〜前に",
+        "〜てください"
+      ]
+    },
+    {
+      "id": "k4-r133",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{彼|かれ}の{名前|なまえ}を、==知って==いますか。",
+      "choices": [
+        "しって",
+        "しりて",
+        "しえって",
+        "ちって"
+      ],
+      "a": 0,
+      "fr": "Connaissez-vous son nom ?",
+      "explain": "**{知|し}る** : savoir, connaître. ちって : 知 ち est la lecture on ({知識|ちしき}). しりて : forme fausse. **〜ている** : état (知っている = je sais ; 知らない = je ne sais pas).",
+      "notions": [
+        "知る (lecture)",
+        "〜ている (état)",
+        "を知る"
+      ]
+    },
+    {
+      "id": "k4-r134",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "この==いみ==が、{分|わ}かりません。",
+      "choices": [
+        "意味",
+        "意未",
+        "音味",
+        "億味"
+      ],
+      "a": 0,
+      "fr": "Je ne comprends pas ce sens.",
+      "explain": "**{意味|いみ}** : sens (意 い « idée » + 味 み « goût »). 音 おん ressemble au bas de 意 ; 億 おく (cent millions) ressemble à 意 (même 意) ; 未 み (pas encore) ressemble à 味. **〜が分かる** : comprendre.",
+      "notions": [
+        "意味 (kanji)",
+        "が分かりません",
+        "この + 名詞"
+      ]
+    },
+    {
+      "id": "k4-r135",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "この{料理|りょうり}は、==味==がとてもいいです。",
+      "choices": [
+        "み",
+        "あじ",
+        "あじわい",
+        "あま"
+      ],
+      "a": 1,
+      "fr": "Le goût de ce plat est très bon.",
+      "explain": "**{味|あじ}** : goût (mot seul). み est la lecture on, dans les mots composés ({意味|いみ}). あま = {甘|あま} (sucré). あじわい = {味|あじ}わい (saveur). **〜は〜がいい** : thème + sujet.",
+      "notions": [
+        "味 (lecture)",
+        "は〜が (double sujet)",
+        "味 (あじ・み)"
+      ]
+    },
+    {
+      "id": "k4-r136",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==すき==な{色|いろ}は、{青|あお}です。",
+      "choices": [
+        "好き",
+        "如き",
+        "妊き",
+        "姉き"
+      ],
+      "a": 0,
+      "fr": "Ma couleur préférée est le bleu.",
+      "explain": "**{好|す}き** : aimer (女 « femme » + 子 « enfant »). 妊 にん (grossesse), 如 じょ (comme) et 姉 あね (grande sœur) ont aussi la clé 女. **{好|す}きな + nom** : préféré ; **は〜です**.",
+      "notions": [
+        "好き (kanji)",
+        "好きな + 名詞",
+        "は〜です"
+      ]
+    },
+    {
+      "id": "k4-r137",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{天気|てんき}が==悪くて==、{試合|しあい}は{中止|ちゅうし}になりました。",
+      "choices": [
+        "わるくて",
+        "にくくて",
+        "あくくて",
+        "よくなくて"
+      ],
+      "a": 0,
+      "fr": "Le temps était mauvais, donc le match a été annulé.",
+      "explain": "**{悪|わる}い** : mauvais. あく est la lecture on ({悪人|あくにん}). にくい = {憎|にく}い (haïr). よくない = {良|よ}くない (pas bon). **〜くて** : cause ; **〜になる** : devenir, être décidé.",
+      "notions": [
+        "悪い (lecture)",
+        "〜くて (cause)",
+        "〜になる"
+      ]
+    },
+    {
+      "id": "k4-r138",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==ただしい=={答|こた}えを{選|えら}んでください。",
+      "choices": [
+        "五しい",
+        "王しい",
+        "止しい",
+        "正しい"
+      ],
+      "a": 3,
+      "fr": "Choisissez la bonne réponse.",
+      "explain": "**{正|ただ}しい** : juste, correct (正 せい). 止 と(まる) (s'arrêter), 王 おう (roi) et 五 ご ressemblent à 正. **adjectif en い + nom** ; **〜てください**.",
+      "notions": [
+        "正しい (kanji)",
+        "〜てください",
+        "答え"
+      ]
+    },
+    {
+      "id": "k4-r139",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==注意==して{歩|ある}いてください。",
+      "choices": [
+        "ちゅうい",
+        "ちゅうえ",
+        "じゅうい",
+        "しゅうい"
+      ],
+      "a": 0,
+      "fr": "Faites attention en marchant.",
+      "explain": "**{注意|ちゅうい}** : attention (注 ちゅう + 意 い). じゅうい : 住 じゅう (habiter) ressemble à 注. しゅうい = {周囲|しゅうい} (alentours). ちゅうえ : 意 se lit い. **〜してください** : verbe en する.",
+      "notions": [
+        "注意 (lecture)",
+        "〜してください",
+        "注意する"
+      ]
+    },
+    {
+      "id": "k4-r140",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{今日|きょう}は、==とくべつ==な{日|ひ}です。",
+      "choices": [
+        "特別",
+        "時別",
+        "待別",
+        "持別"
+      ],
+      "a": 0,
+      "fr": "Aujourd'hui est un jour spécial.",
+      "explain": "**{特別|とくべつ}** : spécial (特 とく + 別 べつ). 持 も(つ), 待 ま(つ) et 時 じ/とき ressemblent à 特 (même partie 寺). **な-adjectif + nom** ; **は〜です**.",
+      "notions": [
+        "特別 (kanji)",
+        "な + 名詞",
+        "は〜です"
+      ]
+    },
+    {
+      "id": "k4-r141",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{日本|にほん}には、==多く==の{外国人|がいこくじん}が{住|す}んでいます。",
+      "choices": [
+        "おおく",
+        "たく",
+        "おおおく",
+        "おうく"
+      ],
+      "a": 0,
+      "fr": "Beaucoup d'étrangers vivent au Japon.",
+      "explain": "**{多|おお}く** : beaucoup (forme nominale de {多|おお}い). たく : 多 た est la lecture on ({多数|たすう}). おうく / おおおく : formes fausses. **多くの + nom** : beaucoup de. **〜には〜がいる** : il y a.",
+      "notions": [
+        "多く (lecture)",
+        "多くの + 名詞",
+        "〜に住んでいる"
+      ]
+    },
+    {
+      "id": "k4-r142",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{今年|ことし}は、{雪|ゆき}が==すくない==です。",
+      "choices": [
+        "沙ない",
+        "少ない",
+        "小ない",
+        "砂ない"
+      ],
+      "a": 1,
+      "fr": "Cette année, il y a peu de neige.",
+      "explain": "**{少|すく}ない** : peu nombreux. 小 ちい(さい) (petit) ressemble à 少. 砂 すな (sable) et 沙 さ ressemblent à 少 (partie droite). **〜が少ない** : il y a peu de.",
+      "notions": [
+        "少ない (kanji)",
+        "〜が少ない",
+        "今年"
+      ]
+    },
+    {
+      "id": "k4-r143",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{十人|じゅうにん}==以上=={集|あつ}まらないと、{始|はじ}められません。",
+      "choices": [
+        "いしょう",
+        "いじょう",
+        "いじょ",
+        "いうえ"
+      ],
+      "a": 1,
+      "fr": "S'il n'y a pas au moins dix personnes, on ne peut pas commencer.",
+      "explain": "**{以上|いじょう}** : au moins, plus de (以 い + 上 じょう). いしょう : pas de dakuten ; いじょ : manque う ; うえ est le kun de 上. **〜ないと** : sinon. **{集|あつ}まる** : se rassembler.",
+      "notions": [
+        "以上 (lecture)",
+        "〜ないと",
+        "集まる"
+      ]
+    },
+    {
+      "id": "k4-r144",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "もう==いちど==、{言|い}ってください。",
+      "choices": [
+        "一度",
+        "一席",
+        "一庶",
+        "一座"
+      ],
+      "a": 0,
+      "fr": "Répétez encore une fois, s'il vous plaît.",
+      "explain": "**{一度|いちど}** : une fois (一 いち + 度 ど). 庶 しょ (commun) ressemble à 度 ; 席 せき (siège) et 座 ざ (s'asseoir) aussi. **もう{一度|いちど}** : encore une fois ; **〜てください**.",
+      "notions": [
+        "一度 (kanji)",
+        "もう一度",
+        "〜てください"
+      ]
+    },
+    {
+      "id": "k4-r145",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "この{町|まち}は、{電車|でんしゃ}が{少|すく}なくて==不便==です。",
+      "choices": [
+        "ぶべん",
+        "ふべい",
+        "ふへん",
+        "ふべん"
+      ],
+      "a": 3,
+      "fr": "Dans cette ville, il y a peu de trains, donc c'est peu pratique.",
+      "explain": "**{不便|ふべん}** : peu pratique (不 ふ « non » + 便 べん). ぶべん : 不 se lit ぶ dans {不用心|ぶようじん} ; ふへん : 便 べん garde son dakuten ; ふべい : faux. **〜くて** : cause ; **不 + kanji** : le contraire.",
+      "notions": [
+        "不便 (lecture)",
+        "〜くて (cause)",
+        "不 (préfixe négatif)"
+      ]
+    },
+    {
+      "id": "k4-r146",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{電車|でんしゃ}が{遅|おく}れて、{会議|かいぎ}に==まにあわなかった==。",
+      "choices": [
+        "門に合わなかった",
+        "間に会わなかった",
+        "問に合わなかった",
+        "間に合わなかった"
+      ],
+      "a": 3,
+      "fr": "Le train avait du retard et je n'ai pas pu arriver à temps à la réunion.",
+      "explain": "**{間|ま}に{合|あ}う** : arriver à temps. 問 もん (question) et 門 もん (porte) ressemblent à 間. 会う あう (rencontrer) se lit pareil que 合う mais n'a pas ce sens. **〜に間に合う** ; **〜て** : cause.",
+      "notions": [
+        "間に合う (kanji)",
+        "〜に間に合う",
+        "〜て (cause)"
+      ]
+    },
+    {
+      "id": "k4-r147",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "この{荷物|にもつ}は==重くて==、{持|も}てません。",
+      "choices": [
+        "じゅうくて",
+        "かさくて",
+        "おもくて",
+        "おもいて"
+      ],
+      "a": 2,
+      "fr": "Ce bagage est lourd, je ne peux pas le porter.",
+      "explain": "**{重|おも}い** : lourd. じゅう est la lecture on ({重要|じゅうよう}). かさ = {傘|かさ} (parapluie). おもいて : く → くて pour relier. **〜くて** : cause ; **{持|も}てません** : potentiel négatif.",
+      "notions": [
+        "重い (lecture)",
+        "〜くて (cause)",
+        "持てない (potentiel)"
+      ]
+    },
+    {
+      "id": "k4-r148",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==かるい==かばんが、ほしいです。",
+      "choices": [
+        "径い",
+        "怪い",
+        "軽い",
+        "経い"
+      ],
+      "a": 2,
+      "fr": "Je voudrais un sac léger.",
+      "explain": "**{軽|かる}い** : léger (軽 けい). 経 けい (passer) et 径 けい (diamètre) se lisent pareil en on ; 怪 かい (étrange) ressemble à 軽 (partie droite). **〜がほしい** : vouloir (un objet).",
+      "notions": [
+        "軽い (kanji)",
+        "〜がほしい",
+        "adjectif en い + 名詞"
+      ]
+    },
+    {
+      "id": "k4-r149",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==広い=={公園|こうえん}で、{遊|あそ}びましょう。",
+      "choices": [
+        "ひろい",
+        "ひらい",
+        "ひるい",
+        "こうい"
+      ],
+      "a": 0,
+      "fr": "Jouons dans le grand parc.",
+      "explain": "**{広|ひろ}い** : vaste, spacieux. ひらい : 広 ひろ(がる), pas ひら. こう est la lecture on ({広告|こうこく}). **adjectif en い + nom** ; **〜ましょう** : proposition.",
+      "notions": [
+        "広い (lecture)",
+        "〜ましょう",
+        "adjectif en い + 名詞"
+      ]
+    },
+    {
+      "id": "k4-r150",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==みじかい=={鉛筆|えんぴつ}では、{書|か}きにくいです。",
+      "choices": [
+        "知い",
+        "短い",
+        "矢い",
+        "豆い"
+      ],
+      "a": 1,
+      "fr": "Avec un crayon court, c'est difficile d'écrire.",
+      "explain": "**{短|みじか}い** : court (短 たん). 知 し(る) (savoir), 矢 や (flèche) et 豆 まめ (haricot) : 短 = 矢 + 豆, les deux moitiés du kanji. **〜では** : dans ce cas ; **〜にくい** : difficile à.",
+      "notions": [
+        "短い (kanji)",
+        "〜にくい",
+        "〜では (condition)"
+      ]
+    },
+    {
+      "id": "k4-r151",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{背|せ}が==低い==ので、{高|たか}い{所|ところ}に{手|て}が{届|とど}きません。",
+      "choices": [
+        "ていい",
+        "ふくい",
+        "ひくい",
+        "ひきい"
+      ],
+      "a": 2,
+      "fr": "Comme je suis petit, je n'atteins pas les endroits hauts.",
+      "explain": "**{低|ひく}い** : bas, petit. てい est la lecture on ({低下|ていか}). ふくい : faux (福井 Fukui). ひきい : faux. **〜ので** : raison ; **{届|とど}く** : atteindre.",
+      "notions": [
+        "低い (lecture)",
+        "〜ので",
+        "届かない"
+      ]
+    },
+    {
+      "id": "k4-r152",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==ふとい=={木|き}の{下|した}で、{休|やす}みました。",
+      "choices": [
+        "犬い",
+        "大い",
+        "丈い",
+        "太い"
+      ],
+      "a": 3,
+      "fr": "Je me suis reposé sous un arbre au tronc épais.",
+      "explain": "**{太|ふと}い** : épais, gros. 大 おお(きい) (grand) et 犬 いぬ (chien) ressemblent à 太 (un point en plus). 丈 じょう (taille). **〜の下で** : sous ; **adjectif en い + nom**.",
+      "notions": [
+        "太い (kanji)",
+        "〜の下で",
+        "adjectif en い + 名詞"
+      ]
+    },
+    {
+      "id": "k4-r153",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{体|からだ}が==弱い==ので、よく{風邪|かぜ}を{引|ひ}きます。",
+      "choices": [
+        "よわいい",
+        "じゃくい",
+        "たわい",
+        "よわい"
+      ],
+      "a": 3,
+      "fr": "Mon corps est faible, donc j'attrape souvent un rhume.",
+      "explain": "**{弱|よわ}い** : faible. じゃく est la lecture on ({弱点|じゃくてん}). よわいい : faux. たわい : faux. **〜ので** : raison ; **{風邪|かぜ}を{引|ひ}く** : attraper un rhume.",
+      "notions": [
+        "弱い (lecture)",
+        "〜ので",
+        "風邪を引く"
+      ]
+    },
+    {
+      "id": "k4-r154",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "あの==たてもの==は、{図書館|としょかん}です。",
+      "choices": [
+        "律物",
+        "建物",
+        "連物",
+        "健物"
+      ],
+      "a": 1,
+      "fr": "Ce bâtiment-là, c'est la bibliothèque.",
+      "explain": "**{建物|たてもの}** : bâtiment (建 た(てる) + 物 もの). 健 けん (santé) ressemble beaucoup à 建. 律 りつ et 連 れん ont la même clé 辶 / 彳. **あの + nom** : ce … là-bas ; **A は B です**.",
+      "notions": [
+        "建物 (kanji)",
+        "あの + 名詞",
+        "は〜です"
+      ]
+    },
+    {
+      "id": "k4-r155",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "この==品物==は、{安|やす}くて{質|しつ}もいいです。",
+      "choices": [
+        "ひんぶつ",
+        "しなぶつ",
+        "しなもの",
+        "ひんもの"
+      ],
+      "a": 2,
+      "fr": "Cet article n'est pas cher et la qualité est bonne.",
+      "explain": "**{品物|しなもの}** : article, marchandise (品 しな + 物 もの). ひん est la lecture on de 品 ({品質|ひんしつ}) ; ぶつ celle de 物. **〜くて** : liaison ; **〜も** : aussi.",
+      "notions": [
+        "品物 (lecture)",
+        "〜くて (liaison)",
+        "〜も"
+      ]
+    },
+    {
+      "id": "k4-r156",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==何回==も、{同|おな}じ{本|ほん}を{読|よ}みました。",
+      "choices": [
+        "なんかい",
+        "なんがい",
+        "なにかい",
+        "なんくい"
+      ],
+      "a": 0,
+      "fr": "J'ai lu le même livre plusieurs fois.",
+      "explain": "**{何回|なんかい}** : combien de fois (何 なん + 回 かい). なにかい : 何 se lit なに devant d'autres sons, pas ici. なんがい = {何階|なんがい} (quel étage ?) : 階 がい, pas 回 かい. **〜も** : beaucoup de fois.",
+      "notions": [
+        "何回 (lecture)",
+        "〜も (insistance)",
+        "何階 / 何回"
+      ]
+    },
+    {
+      "id": "k4-r157",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "ここに、{電話|でんわ}==ばんごう==を{書|か}いてください。",
+      "choices": [
+        "審号",
+        "畨号",
+        "番号",
+        "番語"
+      ],
+      "a": 2,
+      "fr": "Écrivez ici votre numéro de téléphone.",
+      "explain": "**{番号|ばんごう}** : numéro (番 ばん + 号 ごう). 審 しん (examiner) ressemble à 番 ; 語 ご (langue) se lit pareil que 号 ; 畨 n'est pas un kanji courant. **〜てください**.",
+      "notions": [
+        "番号 (kanji)",
+        "〜てください",
+        "電話番号"
+      ]
+    },
+    {
+      "id": "k4-r158",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==三階==に、{食堂|しょくどう}があります。",
+      "choices": [
+        "さんかい",
+        "さんきゃく",
+        "みっかい",
+        "さんがい"
+      ],
+      "a": 3,
+      "fr": "Il y a un restaurant au troisième étage.",
+      "explain": "**{三階|さんがい}** : 3e étage (三 さん + 階 かい → がい, voisement). さんかい = {三回|さんかい} (trois fois) : 回 ≠ 階. みっかい : 三 se lit みっ pour les jours ({三日|みっか}). **に〜がある** : il y a (choses).",
+      "notions": [
+        "三階 (lecture)",
+        "に〜がある",
+        "階 (がい) / 回 (かい)"
+      ]
+    },
+    {
+      "id": "k4-r159",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{失礼|しつれい}ですが、==何歳==ですか。",
+      "choices": [
+        "なにさい",
+        "なんとし",
+        "なんざい",
+        "なんさい"
+      ],
+      "a": 3,
+      "fr": "Excusez-moi, quel âge avez-vous ?",
+      "explain": "**{何歳|なんさい}** : quel âge (何 なん + 歳 さい). なにさい : 何 se lit なん devant さ. なんとし : とし est le kun de 歳 ({年|とし}) mais pas ici. なんざい : pas de dakuten. **〜ですが** : introduction polie.",
+      "notions": [
+        "何歳 (lecture)",
+        "〜ですが (préambule)",
+        "歳 (さい)"
+      ]
+    },
+    {
+      "id": "k4-r160",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{来週|らいしゅう}の{予定|よてい}を、==決めて==ください。",
+      "choices": [
+        "はなめて",
+        "きまって",
+        "きめて",
+        "けつめて"
+      ],
+      "a": 2,
+      "fr": "Fixez votre programme de la semaine prochaine.",
+      "explain": "**{決|き}める** : décider (transitif). きまる = {決|き}まる (être décidé, intransitif) → きまって. けつ est la lecture on ({決定|けってい}). はな est le kun de 話 / 放. **〜てください**.",
+      "notions": [
+        "決める (lecture)",
+        "〜てください",
+        "決める / 決まる"
+      ]
+    },
+    {
+      "id": "k4-r161",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==つぎ==の{駅|えき}で、{降|お}りましょう。",
+      "choices": [
+        "次",
+        "吹",
+        "欠",
+        "決"
+      ],
+      "a": 0,
+      "fr": "Descendons à la prochaine gare.",
+      "explain": "**{次|つぎ}** : suivant. 欠 けつ (manquer) est la partie droite de 次 ; 吹 ふ(く) (souffler) et 決 けつ ressemblent à 次. **〜で降りる** : descendre à ; **〜ましょう**.",
+      "notions": [
+        "次 (kanji)",
+        "〜で降りる",
+        "〜ましょう"
+      ]
+    },
+    {
+      "id": "k4-r162",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{先生|せんせい}に{聞|き}く{前|まえ}に、まず==調べて==みてください。",
+      "choices": [
+        "ちょうべて",
+        "ととのべて",
+        "しめべて",
+        "しらべて"
+      ],
+      "a": 3,
+      "fr": "Avant de demander au professeur, cherchez d'abord par vous-même.",
+      "explain": "**{調|しら}べる** : chercher, vérifier. ちょう est la lecture on ({調査|ちょうさ}). ととの(える) = {整|ととの}える (mettre en ordre). しめ(る) = {閉|し}める. **〜てみる** : essayer ; **〜前に**.",
+      "notions": [
+        "調べる (lecture)",
+        "〜てみてください",
+        "〜前に"
+      ]
+    },
+    {
+      "id": "k4-r163",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==へんじ==が{遅|おそ}くて、すみません。",
+      "choices": [
+        "返事",
+        "返車",
+        "反事",
+        "変事"
+      ],
+      "a": 0,
+      "fr": "Désolé pour ma réponse tardive.",
+      "explain": "**{返事|へんじ}** : réponse (返 へん « rendre » + 事 じ). 変事 へんじ = événement fâcheux (même lecture, autre mot). 反 はん ressemble à 返 ; 車 しゃ ressemble à 事. **〜くて** : cause ; **すみません** : excuse.",
+      "notions": [
+        "返事 (kanji)",
+        "〜くて (cause)",
+        "すみません"
+      ]
+    },
+    {
+      "id": "k4-r164",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{店|みせ}で{お金|かね}を==払って==、{物|もの}を{買|か}います。",
+      "choices": [
+        "ばらって",
+        "はらって",
+        "ふつって",
+        "はらいて"
+      ],
+      "a": 1,
+      "fr": "On paie de l'argent au magasin et on achète des articles.",
+      "explain": "**{払|はら}う** : payer. ばらって : pas de dakuten. ふつ est la lecture on de 払 ({支払|しはらい}) ; はらいて : forme fausse. **{お金|かね}を払う** : payer ; **Vて** : enchaînement.",
+      "notions": [
+        "払う (lecture)",
+        "Vて (enchaînement)",
+        "で (lieu)"
+      ]
+    },
+    {
+      "id": "k4-r165",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{子供|こども}は、{公園|こうえん}で==あそんで==います。",
+      "choices": [
+        "週んで",
+        "道んで",
+        "逃んで",
+        "遊んで"
+      ],
+      "a": 3,
+      "fr": "Les enfants jouent dans le parc.",
+      "explain": "**{遊|あそ}ぶ** : jouer. 逃 に(げる) (fuir), 道 みち et 週 しゅう (semaine) partagent la clé 辶 avec 遊. **〜ている** : action en cours ; **で** : lieu.",
+      "notions": [
+        "遊ぶ (kanji)",
+        "〜ている (en cours)",
+        "で (lieu)"
+      ]
+    },
+    {
+      "id": "k4-r166",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{私|わたし}は==泳げます==が、{弟|おとうと}は{泳|およ}げません。",
+      "choices": [
+        "ながれます",
+        "およげます",
+        "およぎます",
+        "えいげます"
+      ],
+      "a": 1,
+      "fr": "Moi je sais nager, mais mon petit frère ne sait pas.",
+      "explain": "**{泳|およ}げる** : savoir nager (forme potentielle de 泳ぐ). およぎます = forme polie simple (nager). えい est la lecture on ({水泳|すいえい}). ながれます = {流|なが}れます (couler). **〜が** : opposition.",
+      "notions": [
+        "泳ぐ (lecture)",
+        "可能形 (potentiel)",
+        "〜が (opposition)"
+      ]
+    },
+    {
+      "id": "k4-r167",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==さけ==は、{二十歳|はたち}から{飲|の}めます。",
+      "choices": [
+        "酒",
+        "西",
+        "洒",
+        "酉"
+      ],
+      "a": 0,
+      "fr": "On peut boire de l'alcool à partir de vingt ans.",
+      "explain": "**{酒|さけ}** : alcool, saké (酒 しゅ). 洒 しゃ (élégant) ressemble à 酒. 西 にし (ouest) et 酉 とり (signe du coq) ressemblent à la partie 酉 de 酒. **〜から** : à partir de ; **{飲|の}める** : potentiel.",
+      "notions": [
+        "酒 (kanji)",
+        "〜から (début)",
+        "飲める (potentiel)"
+      ]
+    },
+    {
+      "id": "k4-r168",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==今晩==、{友達|ともだち}が{家|いえ}に{来|き}ます。",
+      "choices": [
+        "こんぱん",
+        "こんばん",
+        "きんばん",
+        "いまばん"
+      ],
+      "a": 1,
+      "fr": "Ce soir, un ami vient chez moi.",
+      "explain": "**{今晩|こんばん}** : ce soir (今 こん + 晩 ばん). いまばん : 今 se lit いま seul. こんぱん : ばん garde son dakuten. きんばん : 今 se lit きん seulement dans quelques mots rares, pas ici. **が** : sujet ; **に来る**.",
+      "notions": [
+        "今晩 (lecture)",
+        "〜に来る",
+        "が (sujet)"
+      ]
+    },
+    {
+      "id": "k4-r169",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{明日|あした}は、{雨|あめ}が==ふる==かもしれません。",
+      "choices": [
+        "降る",
+        "障る",
+        "除る",
+        "陸る"
+      ],
+      "a": 0,
+      "fr": "Demain, il se peut qu'il pleuve.",
+      "explain": "**{降|ふ}る** : tomber (pluie, neige). 除 じょ (enlever), 陸 りく (terre ferme) et 障 しょう (obstacle) ont la même clé 阝 que 降. **〜かもしれない** : il se peut que ; **{雨|あめ}が降る**.",
+      "notions": [
+        "降る (kanji)",
+        "かもしれません",
+        "雨が降る"
+      ]
+    },
+    {
+      "id": "k4-r170",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{来月|らいげつ}、{友達|ともだち}が==けっこん==します。",
+      "choices": [
+        "結昏",
+        "給婚",
+        "絵婚",
+        "結婚"
+      ],
+      "a": 3,
+      "fr": "Le mois prochain, un ami se marie.",
+      "explain": "**{結婚|けっこん}** : mariage (結 けつ + 婚 こん). 給 きゅう (donner) et 絵 え (image) ont la même clé 糸 que 結. 昏 こん (obscur) se lit pareil que 婚 mais n'a pas la clé 女. **〜する** : verbe en する.",
+      "notions": [
+        "結婚 (kanji)",
+        "〜する",
+        "来月"
+      ]
+    },
+    {
+      "id": "k4-r171",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==留学==して、{英語|えいご}を{勉強|べんきょう}したいです。",
+      "choices": [
+        "りょうがく",
+        "るがく",
+        "りゅがく",
+        "りゅうがく"
+      ],
+      "a": 3,
+      "fr": "Je voudrais étudier à l'étranger et apprendre l'anglais.",
+      "explain": "**{留学|りゅうがく}** : études à l'étranger (留 りゅう + 学 がく). りゅがく : il manque le son long う. るがく : 留 se lit る dans {留守|るす} (absence), mais pas ici. りょうがく : りょう ≠ りゅう. **〜たい** : vouloir.",
+      "notions": [
+        "留学 (lecture)",
+        "〜たい",
+        "Vて、V"
+      ]
+    },
+    {
+      "id": "k4-r172",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==みなさん==、{静|しず}かにしてください。",
+      "choices": [
+        "貸さん",
+        "皆さん",
+        "昔さん",
+        "階さん"
+      ],
+      "a": 1,
+      "fr": "Tout le monde, silence s'il vous plaît.",
+      "explain": "**{皆|みな}さん** : tout le monde, messieurs-dames (皆 みな). 階 かい (étage) contient 皆. 貸 か(す) et 昔 むかし (autrefois) ressemblent à la forme de 皆. **{静|しず}かにする** : se tenir tranquille ; **〜てください**.",
+      "notions": [
+        "皆さん (kanji)",
+        "〜てください",
+        "静かにする"
+      ]
+    },
+    {
+      "id": "k4-r173",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==部屋==が{広|ひろ}くて、{窓|まど}も{大|おお}きいです。",
+      "choices": [
+        "へや",
+        "ぶおく",
+        "ほや",
+        "ぶや"
+      ],
+      "a": 0,
+      "fr": "La pièce est spacieuse et la fenêtre est grande aussi.",
+      "explain": "**{部屋|へや}** : pièce (lecture irrégulière). ぶや : 部 ぶ (partie) + 屋 や ne donne pas ce mot. ぶおく : 屋 おく est une on rare. ほや : faux. **〜くて** : liaison ; **〜も** : aussi.",
+      "notions": [
+        "部屋 (lecture)",
+        "〜くて (liaison)",
+        "〜も"
+      ]
+    },
+    {
+      "id": "k4-r174",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "==まど==を{閉|し}めてもいいですか。",
+      "choices": [
+        "容",
+        "空",
+        "窓",
+        "突"
+      ],
+      "a": 2,
+      "fr": "Puis-je fermer la fenêtre ?",
+      "explain": "**{窓|まど}** : fenêtre (窓 そう). 空 そら/くう (ciel), 突 とつ (frapper) et 容 よう (contenu) partagent le haut avec 窓 (toit 宀 / 穴). **〜てもいいですか** : permission ; **{閉|し}める** : fermer.",
+      "notions": [
+        "窓 (kanji)",
+        "〜てもいいですか",
+        "閉める"
+      ]
+    },
+    {
+      "id": "k4-r175",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "==冷たい=={水|みず}を、{一杯|いっぱい}ください。",
+      "choices": [
+        "ひえたい",
+        "れいたい",
+        "つめたい",
+        "さむたい"
+      ],
+      "a": 2,
+      "fr": "Un verre d'eau froide, s'il vous plaît.",
+      "explain": "**{冷|つめ}たい** : froid (au toucher). ひえる = {冷|ひ}える (se refroidir) : verbe. さむい = {寒|さむ}い (météo). れい est la lecture on ({冷蔵庫|れいぞうこ}). **〜をください** : demander.",
+      "notions": [
+        "冷たい (lecture)",
+        "〜をください",
+        "冷たい / 寒い"
+      ]
+    },
+    {
+      "id": "k4-r176",
+      "q": "Comment s'écrit le mot surligné ?",
+      "jp": "{今日|きょう}は==むり==ですが、{明日|あした}なら{大丈夫|だいじょうぶ}です。",
+      "choices": [
+        "舞理",
+        "無理",
+        "無里",
+        "無埋"
+      ],
+      "a": 1,
+      "fr": "Aujourd'hui ce n'est pas possible, mais demain ça ira.",
+      "explain": "**{無理|むり}** : impossible (無 む « sans » + 理 り « raison »). 舞 ぶ/まい (danser) ressemble à 無 ; 里 り (village) se lit pareil que 理 sans en avoir le sens ; 埋 まい (enterrer) ressemble à 理. **〜なら** : si c'est le cas.",
+      "notions": [
+        "無理 (kanji)",
+        "〜なら (condition)",
+        "〜ですが"
+      ]
+    },
+    {
+      "id": "k4-r177",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "ここの{駐車場|ちゅうしゃじょう}は、==無料==です。",
+      "choices": [
+        "ぶりょう",
+        "むれい",
+        "むりょう",
+        "なしりょう"
+      ],
+      "a": 2,
+      "fr": "Le parking d'ici est gratuit.",
+      "explain": "**{無料|むりょう}** : gratuit (無 む « sans » + 料 りょう « frais »). むれい : 料 se lit りょう. ぶりょう : 無 se lit ぶ dans {無事|ぶじ}, pas ici. なし est le kun de 無 (なし). **A は B です**.",
+      "notions": [
+        "無料 (lecture)",
+        "は〜です",
+        "無 (む・ぶ)"
+      ]
+    },
+    {
+      "id": "k4-r178",
+      "q": "Comment se lit le mot surligné ?",
+      "jp": "{日本|にほん}では、{考|かんが}えを==自由==に{話|はな}せます。",
+      "choices": [
+        "しゆう",
+        "じよう",
+        "じゆ",
+        "じゆう"
+      ],
+      "a": 3,
+      "fr": "Au Japon, on peut dire librement ses idées.",
+      "explain": "**{自由|じゆう}** : liberté (自 じ + 由 ゆう). じゆ : il manque う. じよう : 由 ne se lit pas よう. しゆう : 自 se lit じ. **{自由|じゆう}に** : librement (adverbe) ; **{話|はな}せる** : pouvoir dire.",
+      "notions": [
+        "自由 (lecture)",
+        "自由に (adverbe)",
+        "話せる"
+      ]
+    }
+  ]
+}
