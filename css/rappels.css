@@ -1,0 +1,60 @@
+/* Rappels surprise du niveau en cours (js/rappels.js) : bouton ⚡ de la barre du haut et fenêtre du QCM. */
+
+html.rappel-open { overflow: hidden; }
+
+.rappel-btn {
+  flex: none; background: none; border: 1px solid var(--line); border-radius: 8px; padding: 0 8px; height: 34px;
+  font-size: 1.05rem; line-height: 1; color: var(--text); cursor: pointer;
+}
+
+.rappel-overlay {
+  position: fixed; inset: 0; z-index: 30; background: rgba(0, 0, 0, .5);
+  display: flex; align-items: flex-end; justify-content: center;
+}
+.rappel-overlay[hidden] { display: none; }
+.r-box {
+  width: 100%; max-width: 620px; max-height: 92vh; overflow-y: auto; overscroll-behavior: contain;
+  background: var(--bg); color: var(--text); border-radius: 16px 16px 0 0;
+  padding: 16px 16px calc(20px + env(safe-area-inset-bottom));
+}
+@media (min-width: 700px) {
+  .rappel-overlay { align-items: center; }
+  .r-box { border-radius: 16px; }
+}
+
+.r-head { display: flex; align-items: center; gap: 8px; }
+.r-head h2 { flex: 1; margin: 0; font-size: 1.15rem; }
+.r-app { font-size: .75rem; font-weight: 600; color: var(--muted); border: 1px solid var(--line); border-radius: 10px; padding: 1px 8px; }
+.r-x { background: none; border: 0; color: var(--muted); font-size: 1.3rem; cursor: pointer; padding: 4px 8px; }
+
+.r-consigne { margin: 12px 0 4px; font-weight: 600; color: var(--accent); }
+.r-phrase { font-size: 1.3rem; line-height: 2; margin: 8px 0; }
+.r-mot { white-space: nowrap; }
+.r-yomi { font-size: .7em; color: var(--muted); font-weight: 400; }
+.choice .r-yomi { font-size: .65em; }
+.r-sep { color: var(--muted); }
+.r-choices { margin-top: 10px; }
+.r-choices .choice { line-height: 1.6; }
+.r-fr { color: var(--muted); font-style: italic; }
+.r-explain p { margin: 6px 0; }
+.r-explain, .r-explain .jp { line-height: 1.8; }
+.r-notions { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; }
+.r-notion {
+  display: inline-block; font-size: .8rem; padding: 1px 8px; margin: 2px 4px 2px 0; border-radius: 10px;
+  background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--text);
+}
+
+.r-card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 12px 0;
+}
+.r-card h3 { margin: 0 0 6px; font-size: 1rem; }
+.r-card p { margin: 6px 0; }
+.r-seg { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
+.r-seg button {
+  flex: 1; padding: 8px 6px; border-radius: 8px; border: 1px solid var(--line);
+  background: var(--bg); color: var(--text); font: inherit; font-size: .9rem; cursor: pointer;
+}
+.r-seg button.on { background: var(--accent); border-color: var(--accent); color: var(--accent-text); font-weight: 600; }
+
+.r-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 4px; }
+.r-actions .btn { flex: 1; }

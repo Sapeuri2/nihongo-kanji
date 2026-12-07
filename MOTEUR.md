@@ -34,6 +34,7 @@ des leçons et des exercices déjà publiés : la progression y est rattachée.
 | `js/vues.js` | Vues : accueil, leçon, question, résultat, réglages |
 | `js/ma-liste.js` | Ma liste côté interface : étoile, page `#/liste`, révision |
 | `js/bulle.js` | Bulle et antisèche des points clés |
+| `js/rappels.js`, `js/rappels-banque.js`, `css/rappels.css` | Rappels surprise du niveau en cours (bouton ⚡) ; actifs seulement si `js/config.js` donne `rappels` |
 | `js/ui.js` | Petits éléments communs (barre de maîtrise, message bref) |
 | `js/state.js` | Progression, répétition espacée, fusion entre appareils |
 | `js/sync.js` | Synchronisation via un Gist GitHub privé |
@@ -53,8 +54,7 @@ des leçons et des exercices déjà publiés : la progression y est rattachée.
 | `js/config.js` | Clés de stockage, nom du fichier Gist, réglages pédagogiques |
 | `css/theme.css` | Couleur principale (rouge pour la grammaire, bleu pour le vocabulaire, vert pour les kanji) |
 | `index.html`, `manifest.webmanifest`, `icons/` | Nom, icône, couleur de la barre du téléphone |
-| Code propre à une appli | Ex. la bulle い/な/て du vocabulaire (`js/memo.js`, `css/memo.css`) |
-| `tools/test-parcours-init.js` | Facultatif : script lancé dans la page avant l'appli pendant le test (ex. vocabulaire : couper les rappels surprise) |
+| `tools/test-parcours-init.js` | Facultatif : script lancé dans la page avant l'appli pendant le test (grammaire, vocabulaire : couper les rappels surprise) |
 | `data/` | Le contenu (leçons, exercices) |
 | `tools/verifier-appli.mjs` | Facultatif : contrôles propres à l'appli, lancés par `tools/verifier.mjs` (code de sortie ≠ 0 = échec) |
 | `README.md`, `PROGRAMME.md` | Documentation de l'appli |
@@ -130,6 +130,49 @@ Les mots épinglés (📌) forment **une seule liste pour toutes les applis** du
 - Page `#/liste` + bouton 📌 + carte d'accueil : tri, « Réviser ma liste » (20 questions générées : mot → sens, sens → mot, kanji → lecture ; mauvaises réponses prises dans la liste, complétées par le vocabulaire de l'appli si elle est courte), export Anki (CSV `recto;verso;tags`), JSON, copie.
 - Ces révisions comptent dans le 🔥 mais pas dans la progression de l'appli.
 
+## Format : rappels surprise du niveau en cours (`data/rappels-n4.json`)
+
+Dans la grammaire et le vocabulaire, un QCM surgit de temps en temps (bouton ⚡ de la barre du haut : fréquence,
+quiz éclair de 10 questions, statistiques). Il ne se ferme qu'après une bonne réponse. Les questions viennent des
+**trois** applis : chacune écrit son fichier `data/rappels-n4.json` (le kanji aussi, même s'il n'a pas de fenêtre :
+ses questions s'affichent dans la grammaire et le vocabulaire). Le niveau est réglé à la main par l'agent central
+(`rappels: 'n4'` dans `js/config.js`) ; au N3, ce sera `data/rappels-n3.json`.
+
+**L'esprit** : réviser **tout le niveau**, même ce qui n'a pas encore été vu. Pas de question simple : chaque question
+mélange **au moins 2 notions du niveau** (grammaire + vocabulaire + kanji). Toujours un QCM à cliquer.
+
+```json
+{ "niveau": "N4", "questions": [
+  { "id": "g4-r001",
+    "q": "Choisis la forme qui convient.",
+    "jp": "{雨|あめ}が＿、{明日|あした}の{試合|しあい}は{中止|ちゅうし}になるそうです。",
+    "choices": ["{降|ふ}ったら", "{降|ふ}っても", "{降|ふ}るのに", "{降|ふ}りながら"],
+    "a": 0,
+    "fr": "S'il pleut, il paraît que le match de demain sera annulé.",
+    "explain": "**〜たら** : condition. **〜ても** dirait « même s'il pleut »… **そうです** après la forme neutre = ouï-dire.",
+    "notions": ["〜たら (condition)", "〜ても", "〜のに", "そうだ (ouï-dire)"] }
+] }
+```
+
+- `id` : unique et stable, **`g4-`** (grammaire), **`v4-`** (vocabulaire) ou **`k4-`** (kanji) + `rNNN`. Ne jamais
+  renommer une question publiée (les statistiques y sont rattachées).
+- `q` : consigne courte (facultative si la phrase suffit). `jp` : la phrase, avec 0 à 3 trous `＿`.
+- `choices` : **2 à 4 choix** ; `a` = index de la bonne réponse (l'appli mélange l'ordre).
+  Avec **plusieurs trous**, chaque choix est un tableau d'un morceau par trou : `[["させられて", "おきました"], …]`.
+- `fr` : traduction (montrée après la réponse). `explain` : **obligatoire**, dit pourquoi la bonne réponse est juste
+  **et** pourquoi les autres sont fausses (certaines notions n'ont pas encore été vues).
+- `notions` : au moins 2 étiquettes courtes (montrées après la réponse ; la 1re sert dans « Tes pièges »).
+- Furigana : `{漢字|かんじ}`, affiché **漢字（かんじ）**, à côté du kanji entre parenthèses. Mettre des kanji N4 partout.
+- Kanji à lire : `==試験==` **sans** furigana (sinon la réponse est donnée), choix en kana. Kanji à écrire :
+  `==じてんしゃ==` et choix en kanji sans furigana (`自転車`, `自運車`…).
+- Pièges : des mauvais choix crédibles (vraies erreurs d'apprenant), mais **une seule réponse possible**. Pas deux choix
+  qui s'affichent pareil.
+- `node tools/verifier.mjs` contrôle le fichier (ids, préfixe, choix, trous, explication, notions, furigana).
+
+Exemples de types : bonne forme dans une phrase à plusieurs notions (たら/ば/と/なら + そうだ) ; compléter 2 trous
+(causatif-passif + ておく) ; relier une forme et ce qui la suit (ながら sur la base en ます) ; paires 開く/開ける avec
+ている et てくれませんか ; adverbes, compteurs, mots proches ; lecture ou écriture d'un kanji dans une phrase N4.
+
 ## Format : niveaux (N5, N4…)
 
 Chaque bloc porte son niveau : `"level": "N5"` ou `"level": "N4"`. Les blocs d'un niveau sont rangés ensemble, dans
@@ -138,6 +181,15 @@ Dès qu'un bloc d'un nouveau niveau est dans le manifeste, l'accueil propose « 
 l'utilisateur peut ouvrir ce niveau sans finir le précédent (qui reste ouvert là où il en était).
 
 ## Historique des changements du moteur
+
+### 2026-12-04 — Rappels surprise N4 (grammaire, vocabulaire)
+- La bulle い/な/て du vocabulaire disparaît (`js/memo.js`, `css/memo.css`, et `data/rappels.json` n'est plus lu).
+- À la place, dans la grammaire **et** le vocabulaire : rappels surprise sur **tout le N4**, QCM mêlant plusieurs notions,
+  bloqués jusqu'à une bonne réponse ; bouton ⚡ (fréquence, quiz éclair, statistiques). La fréquence choisie dans
+  l'ancienne bulle est reprise. Statistiques sur l'appareil : `ng-rappels-v1`, `nv-rappels-v1` (non synchronisées).
+- Grammaire : les points clés (い/な, forme て) ne glissent plus de questions surprises dans les séries ni dans les tests
+  (`focusEvery: 0`, `focusInTests: 0`) ; leur antisèche et leur défi éclair restent.
+- Contenu : **chaque appli écrit `data/rappels-n4.json`** (format ci-dessus). Tant qu'aucun fichier n'existe, pas de rappel.
 
 ### 2026-12-02 — Cacher un côté des tableaux de mots (s'interroger)
 - Dans une leçon, au-dessus de chaque tableau `words` / `vocab` : « Tout · Cacher le sens · Cacher le japonais » ; glisser le

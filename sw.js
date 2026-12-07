@@ -5,7 +5,7 @@ const CACHE = `${PREFIX}v1`;
 const CORE = [
   './', 'index.html', 'css/style.css', 'css/theme.css', 'js/app.js', 'js/state.js', 'js/sync.js', 'js/text.js', 'js/liste.js',
   'js/contexte.js', 'js/cours.js', 'js/progression.js', 'js/tirage.js', 'js/points-cles.js', 'js/seance.js', 'js/ui.js',
-  'js/vues.js', 'js/ma-liste.js', 'js/bulle.js', 'js/masque.js',
+  'js/vues.js', 'js/ma-liste.js', 'js/bulle.js', 'js/masque.js', 'js/rappels.js', 'js/rappels-banque.js', 'css/rappels.css',
   'js/config.js', 'data/manifest.json', 'manifest.webmanifest', 'icons/icon-192.png',
 ];
 // Anciens noms de cache des premières versions des applis (grammaire, vocabulaire) : plus utilisés nulle part.

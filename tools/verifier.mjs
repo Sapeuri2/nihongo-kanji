@@ -1,7 +1,8 @@
 // Vérifie le contenu du cours : node tools/verifier.mjs
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { verifierBanque } from '../js/rappels-banque.js';
 
 const root = new URL('../', import.meta.url);
 const read = p => JSON.parse(readFileSync(new URL(p, root), 'utf8'));
@@ -97,6 +98,18 @@ for (const file of manifest.focus || []) {
   for (const ex of f.exercises || []) checkExercise(`${f.id}`, ex, n);
 }
 
+// Rappels surprise (data/rappels-<niveau>.json, facultatif) : QCM mêlant plusieurs notions du niveau.
+const PREFIXES = { grammaire: 'g', vocabulaire: 'v', kanji: 'k' };
+const appId = (existsSync(new URL('js/config.js', root)) && readFileSync(new URL('js/config.js', root), 'utf8').match(/^\s*appId:\s*'([^']*)'/m)?.[1]) || '';
+const prefixe = PREFIXES[appId] || null;
+let rappels = 0;
+for (const f of readdirSync(new URL('data/', root)).filter(f => /^rappels-n\d\.json$/.test(f))) {
+  let data;
+  try { data = read(`data/${f}`); } catch (e) { err(`data/${f}`, `JSON illisible (${e.message})`); continue; }
+  for (const e of verifierBanque(data, prefixe, `data/${f}`)) errors.push(e);
+  rappels += data.questions?.length || 0;
+}
+
 // Contrôles propres à l'appli (facultatif) : tools/verifier-appli.mjs, lancé à la suite.
 const extra = new URL('verifier-appli.mjs', import.meta.url);
 if (existsSync(extra)) {
@@ -109,4 +122,4 @@ if (errors.length) {
   console.error(`\n${errors.length} problème(s).`);
   process.exit(1);
 }
-console.log(`OK : ${n} leçons, ${count} exercices.`);
+console.log(`OK : ${n} leçons, ${count} exercices${rappels ? `, ${rappels} question${rappels > 1 ? 's' : ''} de rappel` : ''}.`);

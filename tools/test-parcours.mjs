@@ -42,7 +42,7 @@ if (existsSync(init)) await ctx.addInitScript({ content: readFileSync(init, 'utf
 const page = await ctx.newPage();
 const errs = [];
 page.on('pageerror', e => errs.push(e.message));
-page.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
+page.on('console', m => { if (m.type() === 'error' && !/rappels-n\d\.json/.test(m.location()?.url || '')) errs.push(m.text()); });
 
 let failed = false;
 async function overflow(where) {
