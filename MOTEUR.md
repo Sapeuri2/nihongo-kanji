@@ -162,7 +162,8 @@ mélange **au moins 2 notions du niveau** (grammaire + vocabulaire + kanji). Tou
 - `fr` : traduction (montrée après la réponse). `explain` : **obligatoire**, dit pourquoi la bonne réponse est juste
   **et** pourquoi les autres sont fausses (certaines notions n'ont pas encore été vues).
 - `notions` : au moins 2 étiquettes courtes (montrées après la réponse ; la 1re sert dans « Tes pièges »).
-- Furigana : `{漢字|かんじ}`, affiché **漢字（かんじ）**, à côté du kanji entre parenthèses. Mettre des kanji N4 partout.
+- Furigana : `{漢字|かんじ}`, toujours écrits. Affichage : furigana cachés (affichés au toucher) si tous ses kanji sont connus
+  (N5, premiers 20 % des kanji N4 de l'appli kanji, leçons faites dans l'appli kanji), sinon furigana au-dessus (jamais de parenthèses).
 - Kanji à lire : `==試験==` **sans** furigana (sinon la réponse est donnée), choix en kana. Kanji à écrire :
   `==じてんしゃ==` et choix en kanji sans furigana (`自転車`, `自運車`…).
 - Pièges : des mauvais choix crédibles (vraies erreurs d'apprenant), mais **une seule réponse possible**. Pas deux choix
@@ -181,6 +182,11 @@ Dès qu'un bloc d'un nouveau niveau est dans le manifeste, l'accueil propose « 
 l'utilisateur peut ouvrir ce niveau sans finir le précédent (qui reste ouvert là où il en était).
 
 ## Historique des changements du moteur
+
+### 2026-12-11 — Rappels N4 : furigana au-dessus, cachés sur les kanji connus
+- Les kanji du N5, des premiers 20 % du N4 (ordre de l'appli kanji) et des leçons faites dans l'appli kanji s'affichent sans
+  furigana ; on les touche pour les voir. Les autres ont leurs furigana au-dessus (plus de lecture entre parenthèses). Contenu : rien à faire
+  (toujours écrire `{漢字|かんじ}`).
 
 ### 2026-12-04 — Rappels surprise N4 (grammaire, vocabulaire)
 - La bulle い/な/て du vocabulaire disparaît (`js/memo.js`, `css/memo.css`, et `data/rappels.json` n'est plus lu).

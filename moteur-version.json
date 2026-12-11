@@ -1,11 +1,11 @@
 {
- "version": "7bdf9ff",
- "date": "2026-12-06T02:08:44+00:00",
+ "version": "53b6652",
+ "date": "2026-12-11T01:58:55+00:00",
  "source": "https://github.com/Sapeuri2/nihongo-central",
  "avertissement": "Fichiers gérés par l'agent central : ne pas les modifier dans ce dépôt.",
  "fichiers": {
-  "MOTEUR.md": "63a26bed83c0240d5267c22d5429daab6f6f8bdf",
-  "css/rappels.css": "6901f27d3a9fdce833e472ecb6f89282999362a2",
+  "MOTEUR.md": "6d62a86353ef37b0fe12eed1ad9b4a79e70b4fd2",
+  "css/rappels.css": "f76a8e98eb69c322e19cdf384ceed43163db7411",
   "css/style.css": "0a2af49d9aee05d086fdc2227deb08a7aa8c23ef",
   "css/theme.css": "5dd315e23b1d07ba1bd9d0a2fcf030073c5aaa08",
   "icons/icon-192.png": "7e8e3dfda2061953f2f63e1775795172824f2709",
@@ -21,8 +21,8 @@
   "js/masque.js": "48f411c4b81a648a707bcf01d424f85421ea5a87",
   "js/points-cles.js": "05efa9701455b6828463f0a4c97e8dcbfd86ff64",
   "js/progression.js": "28e5043ba96c74d471b0f30ed9818bcc405c3fac",
-  "js/rappels-banque.js": "6eeda3a8b892170637314ebea1c461f8c1e0bfcd",
-  "js/rappels.js": "4edf6079bdb1c41bb5263abe9716697449e312bb",
+  "js/rappels-banque.js": "23201f3d5b09a8d6d67f8d1b90f367cb06fd2874",
+  "js/rappels.js": "702dbe25cdc30b322abf038ccdf212eabdce5621",
   "js/seance.js": "faf652611dc9977d11c53a0e023fdc8704e661d2",
   "js/state.js": "1e0bf56bdb46e29989e63ad2c2ab6e8d6bca4a32",
   "js/sync.js": "91cc7bc5a08da42b294d749dd840384056bb6a15",
@@ -32,7 +32,7 @@
   "js/vues.js": "3869005ad655d4de7b45dfa91a20288f5317e4da",
   "manifest.webmanifest": "c558c8d7ded90a644cea4b95598bd40ede58a52b",
   "sw.js": "a7e597d1fca76f4d8128bac988909aa419b43548",
-  "tools/test-parcours.mjs": "98641f45e4eadfbfef8a21e7b6f1c59bbe798bbe",
+  "tools/test-parcours.mjs": "24592a8b6eaa5920fb85999c578a6d56b8e84fde",
   "tools/verifier.mjs": "d1edcd466374358454e8ddd65e050deeac7cb96f"
  }
 }

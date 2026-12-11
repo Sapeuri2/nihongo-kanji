@@ -9,7 +9,7 @@
 
 import { CONFIG } from './config.js';
 import { esc } from './text.js';
-import { LETTRES, choixHTML, phraseHTML, questionsValides, tirer, txt } from './rappels-banque.js';
+import { LETTRES, choixHTML, kanjiConnus, kanjiDeLecon, phraseHTML, questionsValides, tirer, txt } from './rappels-banque.js';
 
 const NIVEAU = CONFIG.rappels;
 const KEY = CONFIG.rappelsKey;
@@ -20,6 +20,7 @@ const APPLIS = ['grammaire', 'vocabulaire', 'kanji'];
 const NOMS = { grammaire: 'Grammaire', vocabulaire: 'Vocabulaire', kanji: 'Kanji' };
 
 let questions = [];
+let connus = null; // kanji déjà étudiés : furigana cachés (kanji touché → furigana)
 let parAppli = {};
 let mem = null;
 let box = null;
@@ -75,19 +76,19 @@ function viewQuiz() {
   const titre = mode === 'surprise' ? `⚡ Rappel ${niveau()}` : `Quiz éclair ${niveau()} · ${quiz.n + 1}/${ECLAIR}`;
   let h = `<div class="r-head"><h2>${titre}</h2><span class="r-app">${NOMS[q.appli]}</span>`
     + `${mode === 'eclair' ? '<button class="r-x" data-r="close" aria-label="Fermer">✕</button>' : ''}</div>`;
-  if (q.q) h += `<p class="r-consigne">${txt(q.q)}</p>`;
-  if (q.jp) h += `<p class="jp r-phrase">${phraseHTML(q, answered ? q.choices[q.a] : null)}</p>`;
+  if (q.q) h += `<p class="r-consigne">${txt(q.q, connus)}</p>`;
+  if (q.jp) h += `<p class="jp r-phrase">${phraseHTML(q, answered ? q.choices[q.a] : null, connus)}</p>`;
   h += `<div class="choices r-choices">${ordre.map((ci, k) => {
     let cls = 'choice';
     if (answered) cls += ci === q.a ? ' good' : k === picked ? ' bad' : ' dim';
-    return `<button class="${cls}" data-r="pick" data-k="${k}" ${answered ? 'disabled' : ''}><span class="key">${k + 1}</span><span class="jp">${choixHTML(q.choices[ci])}</span></button>`;
+    return `<button class="${cls}" data-r="pick" data-k="${k}" ${answered ? 'disabled' : ''}><span class="key">${k + 1}</span><span class="jp">${choixHTML(q.choices[ci], connus)}</span></button>`;
   }).join('')}</div>`;
   if (answered) {
     h += `<div class="fb ${ok ? 'ok' : 'ko'}"><strong>${ok ? '✓ Correct' : '✗ Raté'}</strong>`;
-    if (!q.jp || !q.jp.includes('＿')) h += `<p>Réponse : <span class="jp">${choixHTML(q.choices[q.a])}</span></p>`;
+    if (!q.jp || !q.jp.includes('＿')) h += `<p>Réponse : <span class="jp">${choixHTML(q.choices[q.a], connus)}</span></p>`;
     if (q.fr) h += `<p class="r-fr">« ${esc(q.fr)} »</p>`;
-    h += `<div class="r-explain">${txt(q.explain)}</div>`;
-    h += `<p class="r-notions">${q.notions.map(n => `<span class="r-notion">${txt(n)}</span>`).join('')}</p>`;
+    h += `<div class="r-explain">${txt(q.explain, connus)}</div>`;
+    h += `<p class="r-notions">${q.notions.map(n => `<span class="r-notion">${txt(n, connus)}</span>`).join('')}</p>`;
     if (mode === 'surprise') {
       h += ok
         ? '<div class="r-actions"><button class="btn primary" data-r="close">Continuer</button><button class="btn" data-r="again">Encore une</button></div>'
@@ -108,6 +109,8 @@ function viewPanneau() {
   <p class="small muted">Un QCM surgit pendant que tu utilises l'appli. Chaque question mélange plusieurs notions
     du ${niveau()} (grammaire, vocabulaire, kanji), même celles que tu n'as pas encore vues.
     Il ne se ferme qu'après une bonne réponse.</p>
+  <p class="small muted">Les kanji du N5, du début du N4 et des leçons faites dans l'appli kanji n'ont pas de furigana :
+    touche-les pour les voir. Les autres ont leurs furigana au-dessus.</p>
   <section class="r-card"><h3>Fréquence</h3>
     <div class="r-seg">${Object.keys(FREQ).map(f => `<button data-r="freq" data-f="${f}" class="${mem.freq === f ? 'on' : ''}">${f}</button>`).join('')}</div>
   </section>
@@ -116,7 +119,7 @@ function viewPanneau() {
     ${questions.length
     ? `<p class="small">Déjà posées : <strong>${vues.length}</strong> / ${questions.length} · série : <strong>${mem.streak}</strong> · record : <strong>${mem.best}</strong></p>`
     : '<p class="small muted">Pas encore de questions : elles arrivent avec le contenu des applis.</p>'}
-    ${pieges.length ? `<p class="small">Tes pièges : ${pieges.map(q => `<span class="r-notion">${txt(q.notions[0])}</span>`).join('')}</p>` : ''}
+    ${pieges.length ? `<p class="small">Tes pièges : ${pieges.map(q => `<span class="r-notion">${txt(q.notions[0], connus)}</span>`).join('')}</p>` : ''}
   </section>
   ${questions.length ? `<div class="r-actions"><button class="btn primary" data-r="eclair">Quiz éclair (${ECLAIR} questions)</button></div>` : ''}`;
 }
@@ -195,6 +198,36 @@ async function charger() {
   for (const q of questions) if (LETTRES[q.id[0]]) q.appli = LETTRES[q.id[0]];
 }
 
+// Kanji connus (N5 + début du N4 + leçons faites) : contenu de l'appli kanji (carte leçon → kanji, gardée un jour dans les statistiques)
+// et sa progression sur cet appareil (nk-state-v1, lue seulement).
+const JOUR = 24 * 3600 * 1000;
+const urlKanji = f => (CONFIG.appId === 'kanji' ? f : `../nihongo-kanji/${f}`);
+
+async function carteKanji() {
+  if (mem.carte && Date.now() - (mem.carte.t || 0) < JOUR) return mem.carte;
+  try {
+    const json = async f => { const r = await fetch(urlKanji(f), { cache: 'no-cache' }); if (!r.ok) throw new Error(f); return r.json(); };
+    const man = await json('data/manifest.json');
+    const blocs = await Promise.all(man.blocks.map(json));
+    const carte = { t: Date.now(), n5: '', lecons: {} };
+    for (const b of blocs) {
+      for (const l of b.lessons) {
+        const k = kanjiDeLecon(l);
+        if (String(b.level).toUpperCase() === 'N5') carte.n5 += k; else carte.lecons[l.id] = k;
+      }
+    }
+    mem.carte = carte;
+    save();
+  } catch { /* hors ligne : on garde l'ancienne carte s'il y en a une */ }
+  return mem.carte || null;
+}
+
+async function chargerConnus() {
+  let faites = [];
+  try { faites = Object.entries(JSON.parse(localStorage.getItem('nk-state-v1') || '{}').lessons || {}).filter(([, v]) => v?.done).map(([id]) => id); } catch { /* illisible */ }
+  connus = kanjiConnus(await carteKanji(), faites);
+}
+
 async function init() {
   if (!NIVEAU || !KEY) return;
   mem = load();
@@ -204,6 +237,9 @@ async function init() {
   box.innerHTML = '<div class="r-box" role="dialog" aria-modal="true"></div>';
   box.addEventListener('click', e => {
     if (e.target === box) return onAct('close');
+    // Kanji connu touché (hors bouton de choix) : affiche ou cache ses furigana.
+    const cache = e.target.closest('.r-cache');
+    if (cache && !cache.closest('button')) return cache.classList.toggle('vu');
     const el = e.target.closest('[data-r]');
     if (el && !el.disabled) onAct(el.dataset.r, el);
   });
@@ -224,7 +260,7 @@ async function init() {
   placer();
   setTimeout(placer, 1500); // si la barre est complétée après coup par le moteur
 
-  await charger();
+  await Promise.all([charger(), chargerConnus()]);
   // Premier rappel assez vite, puis au rythme choisi.
   const m = FREQ[mem.freq] || 0;
   nextAt = m && questions.length ? Math.round(m * 60 * (0.2 + 0.3 * Math.random())) : Infinity;

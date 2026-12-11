@@ -13,7 +13,7 @@
 //     "explain": "…",                         // obligatoire : pourquoi c'est juste ET pourquoi les autres sont faux
 //     "notions": ["〜たら", "〜そうです (ouï-dire)"] // au moins 2 notions du niveau
 // } ] }
-// Furigana : {漢字|かんじ}, affiché « 漢字（かんじ） ». Kanji à lire : ==漢字== sans furigana.
+// Furigana : {漢字|かんじ}, au-dessus du kanji ; cachés (lecture au toucher) si ses kanji sont déjà connus. Kanji à lire : ==漢字== sans furigana.
 
 import { esc } from './text.js';
 
@@ -23,12 +23,35 @@ export const LETTRES = { g: 'grammaire', v: 'vocabulaire', k: 'kanji' };
 
 const KANJI = /[㐀-鿿]/;
 
-// Texte du contenu → HTML : furigana entre parenthèses à côté du kanji, **gras**, ==surligné==.
-export function txt(s) {
+// Texte du contenu → HTML : **gras**, ==surligné==, et {漢字|かんじ} :
+// - kanji tous connus (`connus`, ensemble de kanji) : furigana cachés (kanji touché → affichés) ;
+// - sinon : furigana au-dessus du kanji, comme dans le reste de l'appli.
+const KANJI_G = /[㐀-鿿]/g;
+export const tousConnus = (mot, connus) => !!connus && (mot.match(KANJI_G) || []).every(c => connus.has(c));
+
+export function txt(s, connus = null) {
   return esc(s)
-    .replace(/\{([^|{}]+)\|([^{}]+)\}/g, '<span class="r-mot">$1<span class="r-yomi">（$2）</span></span>')
+    .replace(/\{([^|{}]+)\|([^{}]+)\}/g, (_, k, r) => (tousConnus(k, connus)
+      ? `<ruby class="r-cache">${k}<rt>${r}</rt></ruby>`
+      : `<ruby>${k}<rt>${r}</rt></ruby>`))
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     .replace(/==(.+?)==/g, '<mark>$1</mark>');
+}
+
+// Kanji étudiés dans une leçon de l'appli kanji : sections titrées « 町 · ville, quartier ».
+export function kanjiDeLecon(l) {
+  return (l.sections || []).map(x => String(x.h || '').match(/^([㐀-鿿]) · /)?.[1]).filter(Boolean).join('');
+}
+
+// Kanji connus : tout le N5, les premiers `PART_N4` des kanji N4 (ordre de l'appli kanji),
+// plus ceux des leçons faites dans l'appli kanji.
+// `carte` = { n5: '日本人…', lecons: { 'k4-01': '町村…' } } (leçons N4 dans l'ordre) ; `faites` = ids des leçons validées.
+export const PART_N4 = 0.2;
+export function kanjiConnus(carte, faites = [], part = PART_N4) {
+  if (!carte) return null;
+  const n4 = Object.values(carte.lecons).join('');
+  const debut = [...n4].slice(0, Math.ceil([...n4].length * part));
+  return new Set([...carte.n5, ...debut, ...faites.flatMap(id => [...(carte.lecons[id] || '')])]);
 }
 
 // Texte brut (sans balisage ni lecture) : pour comparer deux choix.
@@ -40,16 +63,16 @@ export const trous = q => String(q.jp || '').split('＿').length - 1;
 export const morceaux = c => (Array.isArray(c) ? c : [c]);
 
 // Un choix affiché sur un bouton : « A … B » s'il remplit plusieurs trous.
-export const choixHTML = c => morceaux(c).map(txt).join(' <span class="r-sep">…</span> ');
+export const choixHTML = (c, connus = null) => morceaux(c).map(x => txt(x, connus)).join(' <span class="r-sep">…</span> ');
 
 // Phrase avec ses trous ; `rempli` (un choix) remplit les trous une fois la réponse donnée.
-export function phraseHTML(q, rempli = null) {
+export function phraseHTML(q, rempli = null, connus = null) {
   const parts = String(q.jp || '').split('＿');
   const m = rempli == null ? [] : morceaux(rempli);
-  return parts.map(txt).reduce((h, p, i) => {
+  return parts.map(x => txt(x, connus)).reduce((h, p, i) => {
     if (i === 0) return p;
     const f = m[i - 1];
-    return `${h}<span class="blank${f == null ? '' : ' filled'}">${f == null ? '' : txt(f)}</span>${p}`;
+    return `${h}<span class="blank${f == null ? '' : ' filled'}">${f == null ? '' : txt(f, connus)}</span>${p}`;
   }, '');
 }
 

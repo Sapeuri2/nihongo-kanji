@@ -28,16 +28,15 @@ html.rappel-open { overflow: hidden; }
 .r-x { background: none; border: 0; color: var(--muted); font-size: 1.3rem; cursor: pointer; padding: 4px 8px; }
 
 .r-consigne { margin: 12px 0 4px; font-weight: 600; color: var(--accent); }
-.r-phrase { font-size: 1.3rem; line-height: 2; margin: 8px 0; }
-.r-mot { white-space: nowrap; }
-.r-yomi { font-size: .7em; color: var(--muted); font-weight: 400; }
-.choice .r-yomi { font-size: .65em; }
+.r-phrase { font-size: 1.3rem; line-height: 2.3; margin: 8px 0; }
+.r-cache { cursor: pointer; }
+.r-box ruby.r-cache rt { visibility: hidden; }
+.r-box ruby.r-cache.vu rt { visibility: visible; }
 .r-sep { color: var(--muted); }
 .r-choices { margin-top: 10px; }
-.r-choices .choice { line-height: 1.6; }
 .r-fr { color: var(--muted); font-style: italic; }
 .r-explain p { margin: 6px 0; }
-.r-explain, .r-explain .jp { line-height: 1.8; }
+.r-explain, .r-explain .jp { line-height: 2.1; }
 .r-notions { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; }
 .r-notion {
   display: inline-block; font-size: .8rem; padding: 1px 8px; margin: 2px 4px 2px 0; border-radius: 10px;
