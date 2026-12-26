@@ -34,6 +34,7 @@ des leçons et des exercices déjà publiés : la progression y est rattachée.
 | `js/vues.js` | Vues : accueil, leçon, question, résultat, réglages |
 | `js/ma-liste.js` | Ma liste côté interface : étoile, page `#/liste`, révision |
 | `js/bulle.js` | Bulle et antisèche des points clés |
+| `js/jeux.js`, `js/jeux-donnees.js`, `css/jeux.css` | Mini-jeux kanji (bouton 🎮 : Swipe, Paires, Pluie) ; actifs seulement si `js/config.js` donne `jeux` (appli kanji) |
 | `js/rappels.js`, `js/rappels-banque.js`, `css/rappels.css` | Rappels surprise du niveau en cours (bouton ⚡) ; actifs seulement si `js/config.js` donne `rappels` |
 | `js/ui.js` | Petits éléments communs (barre de maîtrise, message bref) |
 | `js/state.js` | Progression, répétition espacée, fusion entre appareils |
@@ -182,6 +183,15 @@ Dès qu'un bloc d'un nouveau niveau est dans le manifeste, l'accueil propose « 
 l'utilisateur peut ouvrir ce niveau sans finir le précédent (qui reste ouvert là où il en était).
 
 ## Historique des changements du moteur
+
+### 2026-12-26 — Mini-jeux kanji (bouton 🎮, appli kanji)
+- Trois jeux sur les kanji « du moment » : leçon en cours, 3 dernières leçons faites, kanji ratés dans les jeux
+  (ceux-ci reviennent plus souvent). **Swipe** : flashcards, on retourne la carte puis on glisse à droite (je savais)
+  ou à gauche (à revoir, la carte revient 3 cartes plus loin). **Paires** : relier kanji ↔ sens et mot ↔ lecture,
+  4 manches contre la montre (+3 s par erreur). **Pluie** : répondre (sens ou lecture) avant que le kanji touche le sol,
+  ça accélère, 3 vies. Records et statistiques sur l'appareil (`nk-jeux-v1`), progression de l'appli jamais écrite.
+- Contenu : rien à faire. Les jeux lisent les sections « 乗 · sens » (`**On** : … **Kun** : …`, 2e paragraphe = aide,
+  `vocab`) : garder ce format.
 
 ### 2026-12-11 — Rappels N4 : furigana au-dessus, cachés sur les kanji connus
 - Les kanji du N5, des premiers 20 % du N4 (ordre de l'appli kanji) et des leçons faites dans l'appli kanji s'affichent sans

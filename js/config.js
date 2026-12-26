@@ -28,4 +28,7 @@ export const CONFIG = {
   focusInTests: 3, // points clés : questions ajoutées à chaque test / examen (comptent dans la note)
   focusChallengeSize: 10, // points clés : longueur du défi éclair
   hideBlankTranslation: true, // phrases à trous : traduction cachée derrière « Voir la traduction » jusqu'à la réponse
+
+  // Mini-jeux (js/jeux.js, bouton 🎮) : clé des statistiques et records sur l'appareil. Ne jamais changer.
+  jeux: 'nk-jeux-v1',
 };
